@@ -16,6 +16,19 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Grab Turkcell TV+ EPG via channels.xml
+        continue-on-error: true
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git /tmp/epg
+          cd /tmp/epg
+          npm install
+          npm run grab -- --channels="${{ github.workspace }}/channels.xml" --output="${{ github.workspace }}/tvplus.xml" --days=3 --maxConnections=4 --timeout=30000
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
