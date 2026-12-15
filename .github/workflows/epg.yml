@@ -28,11 +28,26 @@ jobs:
               "https://epg.pw/xmltv/epg_TR.xml.gz",
           ]
 
-          def clean_id(val):
-              return re.sub(r"@(SD|HD|4K)$", "", val.strip(), flags=re.I)
+          def clean_display_name(name):
+              name = re.sub(r"\s*[\(\[][^\)\]]*[\)\]]", "", name)
+              name = re.sub(r"\b(FHD|UHD|HD|SD|4K)\b", "", name, flags=re.I)
+              return re.sub(r"\s+", " ", name).strip()
 
-          def norm_name(val):
-              return re.sub(r"[^a-z0-9ğüşıöç]", "", val.lower())
+          def norm_key(val):
+              val = val.replace("İ", "i").replace("I", "ı").lower()
+              val = (
+                  val.replace("ı", "i")
+                  .replace("ğ", "g")
+                  .replace("ü", "u")
+                  .replace("ş", "s")
+                  .replace("ö", "o")
+                  .replace("ç", "c")
+              )
+              return re.sub(r"[^a-z0-9]", "", val)
+
+          def norm_id(val):
+              val = re.sub(r"@(SD|HD|FHD|UHD|4K)$", "", val.strip(), flags=re.I)
+              return norm_key(val)
 
           target_ids = set()
           id_lookup = {}
@@ -40,22 +55,59 @@ jobs:
 
           try:
               with open("tr.m3u", encoding="utf-8") as f:
-                  m3u_text = f.read()
-              m3u_clean = re.sub(r'@(SD|HD|4K)"', '"', m3u_text, flags=re.I)
-              if m3u_clean != m3u_text:
-                  with open("tr.m3u", "w", encoding="utf-8") as f:
-                      f.write(m3u_clean)
-              for line in m3u_clean.splitlines():
+                  m3u_lines = f.read().splitlines()
+
+              # 1. Geçiş: Mevcut tvg-id ve temizlenmiş kanal isimlerini topla
+              for line in m3u_lines:
+                  if not line.startswith("#EXTINF"):
+                      continue
+                  m_id = re.search(r'tvg-id="([^"]*)"', line)
+                  tid = re.sub(r"@(SD|HD|FHD|UHD|4K)$", "", m_id.group(1).strip(), flags=re.I) if m_id else ""
+                  parts = line.rsplit(",", 1)
+                  raw_name = parts[1].strip() if len(parts) == 2 else ""
+                  nkey = norm_key(clean_display_name(raw_name)) if raw_name else ""
+
+                  if tid:
+                      target_ids.add(tid)
+                      nid = norm_id(tid)
+                      id_lookup[nid] = tid
+                      id_lookup[re.sub(r"tr$", "", nid)] = tid
+                      if nkey:
+                          name_lookup.setdefault(nkey, tid)
+
+              # 2. Geçiş: tvg-id boş olan satırlara isimden kimlik ata ve tr.m3u'yu güncelle
+              updated_lines = []
+              changed = False
+              for line in m3u_lines:
                   if line.startswith("#EXTINF"):
-                      m_id = re.search(r'tvg-id="([^"]+)"', line)
-                      if m_id:
-                          tid = m_id.group(1).strip()
-                          if tid:
-                              target_ids.add(tid)
-                              id_lookup[tid.lower()] = tid
-                              parts = line.rsplit(",", 1)
-                              if len(parts) == 2 and parts[1].strip():
-                                  name_lookup.setdefault(norm_name(parts[1]), tid)
+                      line_clean = re.sub(r'@(SD|HD|FHD|UHD|4K)"', '"', line, flags=re.I)
+                      m_id = re.search(r'tvg-id="([^"]*)"', line_clean)
+                      tid = m_id.group(1).strip() if m_id else ""
+                      parts = line_clean.rsplit(",", 1)
+                      raw_name = parts[1].strip() if len(parts) == 2 else ""
+                      nkey = norm_key(clean_display_name(raw_name)) if raw_name else ""
+
+                      if not tid and nkey:
+                          assigned = name_lookup.get(nkey) or f"Auto.{nkey}.tr"
+                          name_lookup.setdefault(nkey, assigned)
+                          target_ids.add(assigned)
+                          nid = norm_id(assigned)
+                          id_lookup[nid] = assigned
+                          id_lookup[re.sub(r"tr$", "", nid)] = assigned
+                          if m_id:
+                              line_clean = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{assigned}"', line_clean, count=1)
+                          else:
+                              line_clean = line_clean.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-id="{assigned}"', 1)
+
+                      if line_clean != line:
+                          changed = True
+                      updated_lines.append(line_clean)
+                  else:
+                      updated_lines.append(line)
+
+              if changed:
+                  with open("tr.m3u", "w", encoding="utf-8") as f:
+                      f.write("\n".join(updated_lines) + "\n")
           except FileNotFoundError:
               pass
 
@@ -80,17 +132,18 @@ jobs:
                   raw_cid = ch.attrib.get("id", "").strip()
                   if not raw_cid:
                       continue
-                  cid = clean_id(raw_cid)
+                  nid = norm_id(raw_cid)
+                  nid_notr = re.sub(r"tr$", "", nid)
                   dnames = [d.text.strip() for d in ch.findall("display-name") if d.text and d.text.strip()]
                   icon_el = ch.find("icon")
                   icon_src = icon_el.attrib.get("src", "").strip() if icon_el is not None else ""
 
                   if target_ids:
-                      mapped = id_lookup.get(cid.lower())
+                      mapped = id_lookup.get(nid) or id_lookup.get(nid_notr)
                       if not mapped:
                           for dn in dnames:
-                              cand = name_lookup.get(norm_name(dn))
-                              if cand and cand not in progs_by_id:
+                              cand = name_lookup.get(norm_key(clean_display_name(dn)))
+                              if cand:
                                   mapped = cand
                                   break
                       if mapped:
@@ -98,15 +151,19 @@ jobs:
                           if mapped not in channel_meta:
                               channel_meta[mapped] = (dnames or [mapped], icon_src)
                   else:
-                      src_id_to_mapped[raw_cid] = cid
-                      if cid not in channel_meta:
-                          channel_meta[cid] = (dnames or [cid], icon_src)
+                      clean_cid = re.sub(r"@(SD|HD|FHD|UHD|4K)$", "", raw_cid, flags=re.I)
+                      src_id_to_mapped[raw_cid] = clean_cid
+                      if clean_cid not in channel_meta:
+                          channel_meta[clean_cid] = (dnames or [clean_cid], icon_src)
 
               new_progs = {}
+              locked_src = {}
               for prog in root.findall("programme"):
                   raw_cid = prog.attrib.get("channel", "").strip()
                   mapped = src_id_to_mapped.get(raw_cid)
                   if not mapped or mapped in progs_by_id:
+                      continue
+                  if locked_src.setdefault(mapped, raw_cid) != raw_cid:
                       continue
                   start = prog.attrib.get("start", "")
                   stop = prog.attrib.get("stop", "")
@@ -123,6 +180,7 @@ jobs:
               for mapped, plist in new_progs.items():
                   if plist:
                       progs_by_id[mapped] = plist
+              print(f"After {url}: {len(progs_by_id)}/{len(target_ids)} channels matched.")
 
           if not progs_by_id:
               raise SystemExit("No EPG programmes retrieved from any source.")
@@ -142,7 +200,6 @@ jobs:
                   out_root.append(p_el)
 
           ET.ElementTree(out_root).write("guide.xml", encoding="utf-8", xml_declaration=True)
-          print(f"Generated guide.xml for {len(progs_by_id)} channels.")
           EOF
 
       - name: Commit and push
