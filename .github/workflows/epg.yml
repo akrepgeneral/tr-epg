@@ -25,11 +25,20 @@ jobs:
         run: npm install
 
       - run: |
+          [ -f guide.xml ] && cp guide.xml old_guide.xml || true
           cp epg-tool/sites/tvplus.com.tr/tvplus.com.tr.channels.xml channels.xml
           sed -i -E 's/@(SD|HD|4K)"/"/g' channels.xml
           if [ -f tr.m3u ]; then
             sed -i -E 's/@(SD|HD|4K)"/"/g' tr.m3u
-            python3 -c 'import re; ids=set(re.findall(r"tvg-id=\"([^\"]+)\"", open("tr.m3u", encoding="utf-8").read())); lines=open("channels.xml", encoding="utf-8").readlines(); filtered=[l for l in lines if "<channel " not in l or any(f"xmltv_id=\"{i}\"" in l for i in ids)]; open("channels.xml", "w", encoding="utf-8").writelines(filtered) if any("<channel " in l for l in filtered) else None'
+            python3 - << 'EOF'
+          import re
+          m3u = open("tr.m3u", encoding="utf-8").read()
+          ids = set(re.findall(r'tvg-id="([^"]+)"', m3u))
+          lines = open("channels.xml", encoding="utf-8").readlines()
+          filtered = [l for l in lines if "<channel " not in l or any(f'xmltv_id="{i}"' in l for i in ids)]
+          if any("<channel " in l for l in filtered):
+              open("channels.xml", "w", encoding="utf-8").writelines(filtered)
+          EOF
           fi
 
       - working-directory: epg-tool
@@ -37,7 +46,6 @@ jobs:
           npm run grab --- \
             --channels=../channels.xml \
             --output=../guide.xml \
-            --date=$(date -u -d "yesterday" +%Y-%m-%d) \
             --days=3 \
             --maxConnections=8 \
             --delay=150 \
@@ -45,7 +53,44 @@ jobs:
 
       - run: |
           sed -i -E 's/@(SD|HD|4K)"/"/g' guide.xml
-          python3 -c 'import re; xml=open("guide.xml", encoding="utf-8").read(); xml=re.sub(r"<image>.*?</image>", "", xml); xml=re.sub(r"(<programme\b[^>]*>.*?)</programme>", lambda m: re.sub(r"<icon\b[^>]*/>", "", m.group(1)) + "</programme>", xml, flags=re.S); open("guide.xml", "w", encoding="utf-8").write(xml)'
+          python3 - << 'EOF'
+          import os, re
+          from datetime import datetime, timedelta, timezone
+
+          def parse_progs(text):
+              res = {}
+              for m in re.finditer(r'<programme\b([^>]*)>(.*?)</programme>', text, flags=re.S):
+                  attrs, body = m.group(1), m.group(2)
+                  sm = re.search(r'\bstart="(\d{14})', attrs)
+                  cm = re.search(r'\bchannel="([^"]+)"', attrs)
+                  if sm and cm:
+                      body = re.sub(r'<image>.*?</image>', '', body, flags=re.S)
+                      body = re.sub(r'<icon\b[^>]*/>', '', body)
+                      res[(cm.group(1), sm.group(1))] = f'<programme{attrs}>{body}</programme>'
+              return res
+
+          new_xml = open("guide.xml", encoding="utf-8").read()
+          valid_channels = set(re.findall(r'<channel\b[^>]*\bid="([^"]+)"', new_xml))
+          cutoff = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%Y%m%d%H%M%S")
+
+          progs = {}
+          if os.path.exists("old_guide.xml"):
+              old_xml = open("old_guide.xml", encoding="utf-8").read()
+              for k, v in parse_progs(old_xml).items():
+                  if k[0] in valid_channels and k[1] >= cutoff:
+                      progs[k] = v
+              os.remove("old_guide.xml")
+
+          progs.update(parse_progs(new_xml))
+
+          tv_open = re.search(r'<\?xml[^>]*\?>\s*<tv\b[^>]*>', new_xml)
+          header = tv_open.group(0) if tv_open else '<?xml version="1.0" encoding="UTF-8" ?><tv>'
+          channels = re.findall(r'<channel\b[^>]*>.*?</channel>', new_xml, flags=re.S)
+          merged_progs = [progs[k] for k in sorted(progs.keys())]
+
+          out = header + '\n' + '\n'.join(channels) + '\n' + '\n'.join(merged_progs) + '\n</tv>\n'
+          open("guide.xml", "w", encoding="utf-8").write(out)
+          EOF
 
       - run: |
           rm -rf epg-tool
