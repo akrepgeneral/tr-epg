@@ -61,6 +61,16 @@ def clean_tvg_id(raw_id: str, fallback_title: str) -> str:
     return f"{norm}.tr" if norm else "unknown.tr"
 
 
+def apply_catchup_tags(line: str) -> str:
+    line = re.sub(r'\s*(?:tvg-rec|catchup|catchup-days|catchup-source)="[^"]*"', "", line)
+    return re.sub(
+        r'^#EXTINF:([^\s,]*)',
+        r'#EXTINF:\1 tvg-rec="1" catchup="shift" catchup-days="1"',
+        line,
+        count=1,
+    )
+
+
 def load_aliases(path: str = "aliases.json") -> dict:
     p = Path(path)
     if not p.exists():
@@ -106,7 +116,7 @@ def index_root(src_name: str, root: ET.Element, start_limit: str, end_limit: str
             continue
         progs = progs_by_cid.get(cid, [])
         if not progs:
-            continue  # Program akisi bos olan kanal kabuklarini havuza alma
+            continue
         non_empty += 1
         base_names = [cid] + [dn.text.strip() for dn in ch.findall("display-name") if dn.text]
         all_names = expand_compound_names(base_names)
@@ -218,6 +228,8 @@ def main():
                 line = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{canonical_id}"', line)
             else:
                 line = re.sub(r'^#EXTINF:([^\s,]*)', rf'#EXTINF:\1 tvg-id="{canonical_id}"', line, count=1)
+
+            line = apply_catchup_tags(line)
 
             matched, score, info = match_channel(old_id, title, pool, aliases)
             if matched:
