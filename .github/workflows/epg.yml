@@ -18,12 +18,15 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Grab Turksat EPG
+      - name: Grab TR EPG
         run: |
           git clone --depth 1 https://github.com/iptv-org/epg.git
           cd epg
           npm install
-          npm run grab -- --channels=sites/turksatkablo.com.tr/turksatkablo.com.tr.channels.xml --days=2 --output=../guide.xml
+          timeout 3m npm run grab -- --channels=sites/dsmart.com.tr/dsmart.com.tr.channels.xml --days=2 --maxConnections=10 --output=../guide.xml || true
+          if ! grep -q "<programme" ../guide.xml 2>/dev/null; then
+            timeout 3m npm run grab -- --channels=sites/tvplus.com.tr/tvplus.com.tr.channels.xml --days=2 --maxConnections=10 --output=../guide.xml || true
+          fi
           cd ..
           rm -rf epg
 
@@ -34,3 +37,4 @@ jobs:
           git add guide.xml
           git commit -m "Update EPG" || exit 0
           git push
+          
