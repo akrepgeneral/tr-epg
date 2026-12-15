@@ -27,22 +27,38 @@ jobs:
       - run: |
           cp epg-tool/sites/tvplus.com.tr/tvplus.com.tr.channels.xml channels.xml
           sed -i -E 's/@(SD|HD|4K)"/"/g' channels.xml
+          if [ -f tr.m3u ]; then
+            sed -i -E 's/@(SD|HD|4K)"/"/g' tr.m3u
+            python3 - << 'EOF'
+          import re
+          m3u = open("tr.m3u", encoding="utf-8").read()
+          ids = set(re.findall(r'tvg-id="([^"]+)"', m3u))
+          lines = open("channels.xml", encoding="utf-8").readlines()
+          filtered = [l for l in lines if "<channel " not in l or any(f'xmltv_id="{i}"' in l for i in ids)]
+          if any("<channel " in l for l in filtered):
+              open("channels.xml", "w", encoding="utf-8").writelines(filtered)
+          EOF
+          fi
 
       - working-directory: epg-tool
         run: |
           npm run grab --- \
             --channels=../channels.xml \
             --output=../guide.xml \
-            --days=2 \
+            --days=3 \
             --maxConnections=30 \
             --delay=0 \
             --timeout=10000
 
       - run: |
           sed -i -E 's/@(SD|HD|4K)"/"/g' guide.xml
-          if [ -f tr.m3u ]; then
-            sed -i -E 's/@(SD|HD|4K)"/"/g' tr.m3u
-          fi
+          python3 - << 'EOF'
+          import re
+          xml = open("guide.xml", encoding="utf-8").read()
+          xml = re.sub(r'<image>.*?</image>', '', xml)
+          xml = re.sub(r'(<programme\b[^>]*>.*?)</programme>', lambda m: re.sub(r'<icon\b[^>]*/>', '', m.group(1)) + '</programme>', xml, flags=re.S)
+          open("guide.xml", "w", encoding="utf-8").write(xml)
+          EOF
 
       - run: |
           rm -rf epg-tool
