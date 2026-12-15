@@ -1,0 +1,231 @@
+import gzip
+import json
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from difflib import SequenceMatcher
+from pathlib import Path
+
+SOURCES = [
+    ("epgshare01", ["https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"]),
+    ("epg.pw", ["https://epg.pw/xmltv/epg_TR.xml.gz", "https://epg.pw/xmltv/epg_TR.xml"]),
+]
+
+TR_MAP = str.maketrans("İIıŞşĞğÜüÖöÇç", "iiissgguuoocc")
+TZ_TR = timezone(timedelta(hours=3))
+
+
+def extract_numbers(text: str) -> tuple:
+    return tuple(re.findall(r"\d+(?:\.\d+)?", text))
+
+
+def normalize_name(name: str, strip_tv: bool = True) -> str:
+    if not name:
+        return ""
+    s = name.translate(TR_MAP).lower()
+    s = re.sub(r"@(sd|hd|fhd|uhd|4k)\b", "", s)
+    s = re.sub(r"\.(tr|qa|az|de|uk|us)\b", "", s)
+    s = re.sub(r"[\[\(].*?[\]\)]", "", s)
+    s = re.sub(r"^(tr\s*[:|\-]\s*)", "", s)
+    s = re.sub(r"\b(fhd|uhd|hd|sd|4k|hevc|h265|yedek|backup)\b", "", s)
+    s = re.sub(r"[^a-z0-9]", "", s)
+    if strip_tv and len(s) >= 5 and s.endswith("tv"):
+        s = s[:-2]
+    return s
+
+
+def clean_tvg_id(raw_id: str, fallback_title: str) -> str:
+    base = re.sub(r"@(SD|HD|FHD|UHD|4K)\b", "", (raw_id or "").strip(), flags=re.IGNORECASE)
+    if base:
+        return base
+    norm = normalize_name(fallback_title, strip_tv=False)
+    return f"{norm}.tr" if norm else "unknown.tr"
+
+
+def load_aliases(path: str = "aliases.json") -> dict:
+    p = Path(path)
+    if not p.exists():
+        return {}
+    try:
+        raw = json.loads(p.read_text(encoding="utf-8"))
+        return {normalize_name(k): normalize_name(v) for k, v in raw.items()}
+    except Exception as exc:
+        print(f"[UYARI] aliases.json okunamadi: {exc}")
+        return {}
+
+
+def fetch_xml(urls: list[str]) -> ET.Element | None:
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; tr-epg-bot/1.0)"}
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                data = resp.read()
+            if data[:2] == b"\x1f\x8b":
+                data = gzip.decompress(data)
+            return ET.fromstring(data)
+        except Exception as exc:
+            print(f"[UYARI] {url} alinamadi: {exc}")
+    return None
+
+
+def build_pool() -> list[dict]:
+    now_tr = datetime.now(TZ_TR)
+    start_limit = (now_tr - timedelta(days=1)).strftime("%Y%m%d000000")
+    end_limit = (now_tr + timedelta(days=2)).strftime("%Y%m%d000000")
+
+    pool = []
+    for src_name, urls in SOURCES:
+        root = fetch_xml(urls)
+        if root is None:
+            continue
+
+        progs_by_cid = {}
+        for prog in root.findall("programme"):
+            cid = prog.get("channel", "")
+            p_start = prog.get("start", "")[:14]
+            if cid and p_start and (start_limit <= p_start < end_limit):
+                progs_by_cid.setdefault(cid, []).append(prog)
+
+        count = 0
+        for ch in root.findall("channel"):
+            cid = ch.get("id", "")
+            if not cid:
+                continue
+            raw_names = [cid] + [dn.text.strip() for dn in ch.findall("display-name") if dn.text]
+            norms, nums = set(), set()
+            for rn in raw_names:
+                norms.add(normalize_name(rn, strip_tv=False))
+                norms.add(normalize_name(rn, strip_tv=True))
+                nums.add(extract_numbers(rn))
+            norms.discard("")
+            pool.append({
+                "source": src_name,
+                "xml_id": cid,
+                "channel_el": ch,
+                "progs": progs_by_cid.get(cid, []),
+                "norms": norms,
+                "nums": nums,
+            })
+            count += 1
+        print(f"[OK] {src_name}: {count} kanal indekslendi.")
+    return pool
+
+
+def match_channel(m3u_id: str, m3u_title: str, pool: list[dict], aliases: dict):
+    target_norms, target_nums = set(), set()
+    for item in (m3u_id, m3u_title):
+        if not item:
+            continue
+        n1 = normalize_name(item, strip_tv=False)
+        n2 = normalize_name(item, strip_tv=True)
+        target_norms.update([n1, n2])
+        if n1 in aliases:
+            target_norms.add(aliases[n1])
+        if n2 in aliases:
+            target_norms.add(aliases[n2])
+        target_nums.add(extract_numbers(item))
+    target_norms.discard("")
+
+    exact_hits = [e for e in pool if target_norms & e["norms"]]
+    if exact_hits:
+        exact_hits.sort(key=lambda e: len(e["progs"]), reverse=True)
+        return exact_hits[0], 1.0, "exact"
+
+    best_entry, best_score = None, 0.0
+    for entry in pool:
+        if not (target_nums & entry["nums"]):
+            continue
+        for tn in target_norms:
+            for en in entry["norms"]:
+                score = SequenceMatcher(None, tn, en).ratio()
+                weighted = score + (0.02 if entry["progs"] else 0.0)
+                if weighted > best_score:
+                    best_score = weighted
+                    best_entry = entry
+
+    if best_entry and best_score >= 0.86:
+        return best_entry, round(min(best_score, 1.0), 2), "fuzzy"
+
+    closest = f"{best_entry['source']}:{best_entry['xml_id']}" if best_entry else "yok"
+    return None, round(best_score, 2), closest
+
+
+def main():
+    m3u_path = Path("tr.m3u")
+    if not m3u_path.exists():
+        raise FileNotFoundError("Depo kokunde tr.m3u bulunamadi.")
+
+    aliases = load_aliases()
+    pool = build_pool()
+    if not pool:
+        raise RuntimeError("Hicbir EPG kaynagindan veri cekilemedi.")
+
+    lines = m3u_path.read_text(encoding="utf-8").splitlines()
+    out_tv = ET.Element("tv", {"generator-info-name": "akrepgeneral-tr-epg"})
+    used_ids = set()
+    new_m3u = []
+    unmatched = []
+    stats = {"epgshare01": 0, "epg.pw": 0}
+
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("#EXTINF"):
+            id_match = re.search(r'tvg-id="([^"]*)"', line)
+            old_id = id_match.group(1) if id_match else ""
+            title = line.rsplit(",", 1)[-1].strip()
+            canonical_id = clean_tvg_id(old_id, title)
+
+            if id_match:
+                line = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{canonical_id}"', line)
+            else:
+                line = re.sub(r'^#EXTINF:([^\s,]*)', rf'#EXTINF:\1 tvg-id="{canonical_id}"', line, count=1)
+
+            matched, score, info = match_channel(old_id, title, pool, aliases)
+            if matched:
+                stats[matched["source"]] += 1
+                if canonical_id not in used_ids:
+                    used_ids.add(canonical_id)
+                    ch_copy = ET.Element("channel", {"id": canonical_id})
+                    for dn in matched["channel_el"].findall("display-name"):
+                        if dn.text:
+                            dn_el = ET.SubElement(ch_copy, "display-name")
+                            dn_el.text = dn.text
+                    out_tv.append(ch_copy)
+
+                    for prog in matched["progs"]:
+                        p_copy = ET.Element("programme", prog.attrib)
+                        p_copy.set("channel", canonical_id)
+                        for child in prog:
+                            if child.tag in ("icon", "image"):
+                                continue
+                            c_copy = ET.SubElement(p_copy, child.tag, child.attrib)
+                            c_copy.text = child.text
+                        out_tv.append(p_copy)
+            else:
+                unmatched.append((title, canonical_id, score, info))
+
+            new_m3u.append(line)
+            if i + 1 < len(lines):
+                new_m3u.append(lines[i + 1])
+                i += 2
+                continue
+        else:
+            new_m3u.append(line)
+        i += 1
+
+    Path("tr.m3u").write_text("\n".join(new_m3u) + "\n", encoding="utf-8")
+    ET.indent(out_tv, space="  ")
+    ET.ElementTree(out_tv).write("guide.xml", encoding="utf-8", xml_declaration=True)
+
+    print(f"=== OZET: {len(used_ids)} kanal islendi (epgshare01: {stats['epgshare01']}, epg.pw: {stats['epg.pw']}) ===")
+    if unmatched:
+        print("=== ESLESMEYEN KANALLAR ===")
+        for title, cid, score, closest in unmatched:
+            print(f"- {title} (tvg-id='{cid}') -> En yakin aday: {closest} (Skor: {score})")
+
+
+if __name__ == "__main__":
+    main()
