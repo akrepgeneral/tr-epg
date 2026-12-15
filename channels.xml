@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="turksatkablo.com.tr" site_id="1102" lang="tr" xmltv_id="KabloInfo.tr">Kablo Info</channel>
+  <channel site="turksatkablo.com.tr" site_id="1103" lang="tr" xmltv_id="TRT1.tr">TRT 1</channel>
+  <channel site="turksatkablo.com.tr" site_id="1105" lang="tr" xmltv_id="TRTHaber.tr">TRT Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="1106" lang="tr" xmltv_id="">TRT Türk</channel>
+  <channel site="turksatkablo.com.tr" site_id="1107" lang="tr" xmltv_id="">TRT 3 Spor - TBMM TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1109" lang="tr" xmltv_id="SinemaAksiyon.tr">Sinema Aksiyon</channel>
+  <channel site="turksatkablo.com.tr" site_id="1110" lang="tr" xmltv_id="SinemaKomedi.tr">Sinema Komedi</channel>
+  <channel site="turksatkablo.com.tr" site_id="1201" lang="tr" xmltv_id="ATV.am">Atv</channel>
+  <channel site="turksatkablo.com.tr" site_id="1202" lang="tr" xmltv_id="KanalD.tr">Kanal D</channel>
+  <channel site="turksatkablo.com.tr" site_id="1203" lang="tr" xmltv_id="">Star</channel>
+  <channel site="turksatkablo.com.tr" site_id="1204" lang="tr" xmltv_id="SportsTV.tr">Sports Tv</channel>
+  <channel site="turksatkablo.com.tr" site_id="1205" lang="tr" xmltv_id="">NOW</channel>
+  <channel site="turksatkablo.com.tr" site_id="1206" lang="tr" xmltv_id="BloombergHT.tr">Bloomberg HT</channel>
+  <channel site="turksatkablo.com.tr" site_id="1207" lang="tr" xmltv_id="">Al Quran Al Kareem</channel>
+  <channel site="turksatkablo.com.tr" site_id="1302" lang="tr" xmltv_id="TV5.tr">TV 5</channel>
+  <channel site="turksatkablo.com.tr" site_id="1306" lang="tr" xmltv_id="TRTAvaz.tr">TRT Avaz</channel>
+  <channel site="turksatkablo.com.tr" site_id="1310" lang="tr" xmltv_id="BRT1.cy">Brt 1</channel>
+  <channel site="turksatkablo.com.tr" site_id="1311" lang="tr" xmltv_id="">Akit</channel>
+  <channel site="turksatkablo.com.tr" site_id="1312" lang="tr" xmltv_id="">Türkmeneli TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1314" lang="tr" xmltv_id="">Azoomee</channel>
+  <channel site="turksatkablo.com.tr" site_id="1315" lang="tr" xmltv_id="HaberGlobal.tr">Haber Global</channel>
+  <channel site="turksatkablo.com.tr" site_id="1316" lang="tr" xmltv_id="HaberGlobal.tr">Haber Global</channel>
+  <channel site="turksatkablo.com.tr" site_id="1401" lang="tr" xmltv_id="TV8.tr">TV 8</channel>
+  <channel site="turksatkablo.com.tr" site_id="1402" lang="tr" xmltv_id="NTV.tr">NTV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1403" lang="tr" xmltv_id="24TV.tr">24</channel>
+  <channel site="turksatkablo.com.tr" site_id="1406" lang="tr" xmltv_id="">HABERTÜRK TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1408" lang="tr" xmltv_id="">Saudi TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1412" lang="tr" xmltv_id="TV100.tr">tv 100</channel>
+  <channel site="turksatkablo.com.tr" site_id="1505" lang="tr" xmltv_id="">Bloomberg</channel>
+  <channel site="turksatkablo.com.tr" site_id="1506" lang="tr" xmltv_id="">Al Jazeera (Arapça)</channel>
+  <channel site="turksatkablo.com.tr" site_id="1507" lang="tr" xmltv_id="">Al Jazeera (İngilizce)</channel>
+  <channel site="turksatkablo.com.tr" site_id="1509" lang="tr" xmltv_id="AzTV.az">Az TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1510" lang="tr" xmltv_id="VavTV.tr">Vav TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1512" lang="tr" xmltv_id="HalkTV.tr">Halk TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1601" lang="tr" xmltv_id="">Nhk World</channel>
+  <channel site="turksatkablo.com.tr" site_id="1602" lang="tr" xmltv_id="DMAX.tr">DMAX</channel>
+  <channel site="turksatkablo.com.tr" site_id="1603" lang="tr" xmltv_id="">Dream Türk</channel>
+  <channel site="turksatkablo.com.tr" site_id="1604" lang="tr" xmltv_id="MoonbugKids.uk">MOONBUG KIDS</channel>
+  <channel site="turksatkablo.com.tr" site_id="1606" lang="tr" xmltv_id="">TRT Çocuk</channel>
+  <channel site="turksatkablo.com.tr" site_id="1608" lang="tr" xmltv_id="CartoonNetwork.tr">Cartoon Network</channel>
+  <channel site="turksatkablo.com.tr" site_id="1610" lang="tr" xmltv_id="ducktv.sk">Duck TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1612" lang="tr" xmltv_id="">Hayat 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="1614" lang="tr" xmltv_id="">Bengü Türk TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1616" lang="tr" xmltv_id="TRTEBA.tr">TRT Eba</channel>
+  <channel site="turksatkablo.com.tr" site_id="1701" lang="tr" xmltv_id="TGRTHaber.tr">TGRT Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="1702" lang="tr" xmltv_id="TLC.tr">TLC</channel>
+  <channel site="turksatkablo.com.tr" site_id="1703" lang="tr" xmltv_id="">Dw Tv (İngilizce)</channel>
+  <channel site="turksatkablo.com.tr" site_id="1704" lang="tr" xmltv_id="TV5MondeEurope.fr">Tv 5 Monde Europe</channel>
+  <channel site="turksatkablo.com.tr" site_id="1706" lang="tr" xmltv_id="KBSWorld.kr">Kbs World</channel>
+  <channel site="turksatkablo.com.tr" site_id="1707" lang="tr" xmltv_id="">TRT Kurdî</channel>
+  <channel site="turksatkablo.com.tr" site_id="1708" lang="tr" xmltv_id="KonTV.tr">Kon TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1801" lang="tr" xmltv_id="Tivi6.tr">TİVİ 6</channel>
+  <channel site="turksatkablo.com.tr" site_id="1802" lang="tr" xmltv_id="">TV 42</channel>
+  <channel site="turksatkablo.com.tr" site_id="1803" lang="tr" xmltv_id="">HT Spor</channel>
+  <channel site="turksatkablo.com.tr" site_id="1806" lang="tr" xmltv_id="FBTV.tr">FB TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1809" lang="tr" xmltv_id="Eurosport2.fr@France">Eurosport 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="1810" lang="tr" xmltv_id="SSport.tr">S Sport</channel>
+  <channel site="turksatkablo.com.tr" site_id="1901" lang="tr" xmltv_id="TV85.tr">TV 8,5</channel>
+  <channel site="turksatkablo.com.tr" site_id="1902" lang="tr" xmltv_id="GZT.tr">GZT</channel>
+  <channel site="turksatkablo.com.tr" site_id="1908" lang="tr" xmltv_id="SinemaTV.tr">Sinema TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1909" lang="tr" xmltv_id="Sinema2.tr">Sinema 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="1911" lang="tr" xmltv_id="SinemaAile.tr">Sinema Aile</channel>
+  <channel site="turksatkablo.com.tr" site_id="1913" lang="tr" xmltv_id="ANews.tr">A News</channel>
+  <channel site="turksatkablo.com.tr" site_id="2001" lang="tr" xmltv_id="TarihTV.tr">Tarih Tv</channel>
+  <channel site="turksatkablo.com.tr" site_id="2002" lang="tr" xmltv_id="Eurosport1.fr@France">Eurosport 1</channel>
+  <channel site="turksatkablo.com.tr" site_id="2003" lang="tr" xmltv_id="CNBCe.tr">CNBC-e</channel>
+  <channel site="turksatkablo.com.tr" site_id="2012" lang="tr" xmltv_id="">Cctv 4</channel>
+  <channel site="turksatkablo.com.tr" site_id="2013" lang="tr" xmltv_id="CGTN.cn">CGTN</channel>
+  <channel site="turksatkablo.com.tr" site_id="2101" lang="tr" xmltv_id="">Arirang</channel>
+  <channel site="turksatkablo.com.tr" site_id="2102" lang="tr" xmltv_id="">TRT Müzik</channel>
+  <channel site="turksatkablo.com.tr" site_id="2103" lang="tr" xmltv_id="TRTBelgesel.tr">TRT Belgesel</channel>
+  <channel site="turksatkablo.com.tr" site_id="2105" lang="tr" xmltv_id="BRT3.cy">Brt 3</channel>
+  <channel site="turksatkablo.com.tr" site_id="2106" lang="tr" xmltv_id="TMB.tr">TMB</channel>
+  <channel site="turksatkablo.com.tr" site_id="2108" lang="tr" xmltv_id="TRTArabi.tr">TRT Arabi</channel>
+  <channel site="turksatkablo.com.tr" site_id="2114" lang="tr" xmltv_id="beINSportsHaber.tr">beIN SPORTS HABER</channel>
+  <channel site="turksatkablo.com.tr" site_id="2115" lang="tr" xmltv_id="TRTEBA.tr">TRT Eba</channel>
+  <channel site="turksatkablo.com.tr" site_id="2201" lang="tr" xmltv_id="LiderHaber.tr">Lider Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="2209" lang="tr" xmltv_id="ASpor.tr">A Spor</channel>
+  <channel site="turksatkablo.com.tr" site_id="2211" lang="tr" xmltv_id="DiscoveryChannel.tr">Discovery Channel</channel>
+  <channel site="turksatkablo.com.tr" site_id="2212" lang="tr" xmltv_id="">TRT Çocuk</channel>
+  <channel site="turksatkablo.com.tr" site_id="2213" lang="tr" xmltv_id="">NOW</channel>
+  <channel site="turksatkablo.com.tr" site_id="2303" lang="tr" xmltv_id="TRTHaber.tr">TRT Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="2304" lang="tr" xmltv_id="DiyanetTV.tr">Diyanet TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="2306" lang="tr" xmltv_id="">France 24 (İngilizce)</channel>
+  <channel site="turksatkablo.com.tr" site_id="2307" lang="tr" xmltv_id="">France 24 (Fransızca)</channel>
+  <channel site="turksatkablo.com.tr" site_id="2308" lang="tr" xmltv_id="TRT2.tr">TRT 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="2310" lang="tr" xmltv_id="">Ulusal 1</channel>
+  <channel site="turksatkablo.com.tr" site_id="2401" lang="tr" xmltv_id="ATV.tr">Atv</channel>
+  <channel site="turksatkablo.com.tr" site_id="2402" lang="tr" xmltv_id="AHaber.tr">A Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="2403" lang="tr" xmltv_id="AHaber.tr">A Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="2404" lang="tr" xmltv_id="MinikaGo.tr">Minika Go</channel>
+  <channel site="turksatkablo.com.tr" site_id="2406" lang="tr" xmltv_id="APara.tr">a Para</channel>
+  <channel site="turksatkablo.com.tr" site_id="2407" lang="tr" xmltv_id="TGRTHaber.tr">TGRT Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="2505" lang="tr" xmltv_id="TRTSpor.tr">TRT Spor</channel>
+  <channel site="turksatkablo.com.tr" site_id="2506" lang="tr" xmltv_id="EnglishClubTV.uk">English Club TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="2508" lang="tr" xmltv_id="TRT1.tr">TRT 1</channel>
+  <channel site="turksatkablo.com.tr" site_id="2509" lang="tr" xmltv_id="KanalB.tr">Kanal B</channel>
+  <channel site="turksatkablo.com.tr" site_id="2510" lang="tr" xmltv_id="Teve2.tr">Teve 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="2511" lang="tr" xmltv_id="">ID</channel>
+  <channel site="turksatkablo.com.tr" site_id="2601" lang="tr" xmltv_id="BabyTV.uk@UK">BabyTV</channel>
+  <channel site="turksatkablo.com.tr" site_id="2602" lang="tr" xmltv_id="Sinema1001.tr">Sinema 1001</channel>
+  <channel site="turksatkablo.com.tr" site_id="2607" lang="tr" xmltv_id="CGTNDocumentary.cn">CGTN Documentary</channel>
+  <channel site="turksatkablo.com.tr" site_id="2608" lang="tr" xmltv_id="">Minika Çocuk</channel>
+  <channel site="turksatkablo.com.tr" site_id="2614" lang="tr" xmltv_id="TV8.cr">TV 8</channel>
+  <channel site="turksatkablo.com.tr" site_id="2615" lang="tr" xmltv_id="">Ekotürk</channel>
+  <channel site="turksatkablo.com.tr" site_id="2616" lang="tr" xmltv_id="">Al Sunnah Al Nabawiya</channel>
+  <channel site="turksatkablo.com.tr" site_id="2703" lang="tr" xmltv_id="">TRT Diyanet Çocuk</channel>
+  <channel site="turksatkablo.com.tr" site_id="2704" lang="tr" xmltv_id="DaVinci.de">Da Vinci</channel>
+  <channel site="turksatkablo.com.tr" site_id="2708" lang="tr" xmltv_id="TraceUrban.fr">Trace Urban</channel>
+  <channel site="turksatkablo.com.tr" site_id="2709" lang="tr" xmltv_id="TraceSportStars.fr">Trace Sport Stars</channel>
+  <channel site="turksatkablo.com.tr" site_id="2710" lang="tr" xmltv_id="FREEDOM.ua">Freedom</channel>
+  <channel site="turksatkablo.com.tr" site_id="2711" lang="tr" xmltv_id="">TRT Spor Yıldız</channel>
+  <channel site="turksatkablo.com.tr" site_id="2801" lang="tr" xmltv_id="">VIASAT NATURE HD</channel>
+  <channel site="turksatkablo.com.tr" site_id="2802" lang="tr" xmltv_id="EpicDrama.uk@Turkiye">Epic Drama</channel>
+  <channel site="turksatkablo.com.tr" site_id="2806" lang="tr" xmltv_id="ViasatHistory.tr">Viasat History</channel>
+  <channel site="turksatkablo.com.tr" site_id="2807" lang="tr" xmltv_id="ViasatExplore.tr">Viasat Explore</channel>
+  <channel site="turksatkablo.com.tr" site_id="2812" lang="tr" xmltv_id="NTV.tr">NTV</channel>
+  <channel site="turksatkablo.com.tr" site_id="2813" lang="tr" xmltv_id="">CNN Türk</channel>
+  <channel site="turksatkablo.com.tr" site_id="2901" lang="tr" xmltv_id="Kanal7.tr">Kanal 7</channel>
+  <channel site="turksatkablo.com.tr" site_id="2902" lang="tr" xmltv_id="">Ülke TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="2903" lang="tr" xmltv_id="BeyazTV.tr">Beyaz TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="2904" lang="tr" xmltv_id="">Ekol TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="2905" lang="tr" xmltv_id="TVNET.tr">Tvnet</channel>
+  <channel site="turksatkablo.com.tr" site_id="3001" lang="tr" xmltv_id="24TV.tr">24</channel>
+  <channel site="turksatkablo.com.tr" site_id="3002" lang="tr" xmltv_id="">SZC</channel>
+  <channel site="turksatkablo.com.tr" site_id="3003" lang="tr" xmltv_id="MyZenTV.fr">MyZEN TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="3004" lang="tr" xmltv_id="360.tr">360</channel>
+  <channel site="turksatkablo.com.tr" site_id="3005" lang="tr" xmltv_id="CNNInternational.us@MENA">CNN International</channel>
+  <channel site="turksatkablo.com.tr" site_id="3101" lang="tr" xmltv_id="TRTSpor.tr">TRT Spor</channel>
+  <channel site="turksatkablo.com.tr" site_id="3102" lang="tr" xmltv_id="TRTBelgesel.tr">TRT Belgesel</channel>
+  <channel site="turksatkablo.com.tr" site_id="3103" lang="tr" xmltv_id="ASpor.tr">A Spor</channel>
+  <channel site="turksatkablo.com.tr" site_id="3104" lang="tr" xmltv_id="TLC.tr">TLC</channel>
+  <channel site="turksatkablo.com.tr" site_id="3201" lang="tr" xmltv_id="GenTV.ar">Genç TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="3205" lang="tr" xmltv_id="">TH Türk Haber</channel>
+  <channel site="turksatkablo.com.tr" site_id="3206" lang="tr" xmltv_id="">Show</channel>
+  <channel site="turksatkablo.com.tr" site_id="3207" lang="tr" xmltv_id="KanalD.tr">Kanal D</channel>
+  <channel site="turksatkablo.com.tr" site_id="3208" lang="tr" xmltv_id="A2TV.tr">a2</channel>
+  <channel site="turksatkablo.com.tr" site_id="3209" lang="tr" xmltv_id="A2TV.tr">a2</channel>
+  <channel site="turksatkablo.com.tr" site_id="3301" lang="tr" xmltv_id="SinemaAile2.tr">Sinema Aile 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="3302" lang="tr" xmltv_id="SinemaKomedi2.tr">Sinema Komedi 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="3303" lang="tr" xmltv_id="SinemaAksiyon2.tr">Sinema Aksiyon 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="3304" lang="tr" xmltv_id="SinemaYerli.tr">Sinema Yerli</channel>
+  <channel site="turksatkablo.com.tr" site_id="3305" lang="tr" xmltv_id="SinemaYerli2.tr">Sinema Yerli 2</channel>
+  <channel site="turksatkablo.com.tr" site_id="3306" lang="tr" xmltv_id="Sinema1002.tr">Sinema 1002</channel>
+  <channel site="turksatkablo.com.tr" site_id="3401" lang="tr" xmltv_id="TRTWorld.tr">TRT World</channel>
+  <channel site="turksatkablo.com.tr" site_id="3402" lang="tr" xmltv_id="">Planeta RTR</channel>
+  <channel site="turksatkablo.com.tr" site_id="3403" lang="tr" xmltv_id="Russia24.ru">Russia 24</channel>
+  <channel site="turksatkablo.com.tr" site_id="3404" lang="tr" xmltv_id="">Star</channel>
+  <channel site="turksatkablo.com.tr" site_id="3405" lang="tr" xmltv_id="">HABERTÜRK TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="3406" lang="tr" xmltv_id="DMAX.tr">DMAX</channel>
+  <channel site="turksatkablo.com.tr" site_id="3407" lang="tr" xmltv_id="BloombergHT.tr">Bloomberg HT</channel>
+  <channel site="turksatkablo.com.tr" site_id="3501" lang="tr" xmltv_id="Mezzo.fr">Mezzo</channel>
+  <channel site="turksatkablo.com.tr" site_id="3502" lang="tr" xmltv_id="">DocuSCREEN</channel>
+  <channel site="turksatkablo.com.tr" site_id="3503" lang="tr" xmltv_id="LoveNature.ca">Love Nature</channel>
+  <channel site="turksatkablo.com.tr" site_id="3504" lang="tr" xmltv_id="">CosmoSports</channel>
+  <channel site="turksatkablo.com.tr" site_id="3508" lang="tr" xmltv_id="">Show</channel>
+  <channel site="turksatkablo.com.tr" site_id="3509" lang="tr" xmltv_id="">FILMSCREEN</channel>
+  <channel site="turksatkablo.com.tr" site_id="3601" lang="tr" xmltv_id="DisneyJr.tr">Disney Junior</channel>
+  <channel site="turksatkablo.com.tr" site_id="3602" lang="tr" xmltv_id="FX.tr">FX</channel>
+  <channel site="turksatkablo.com.tr" site_id="3604" lang="tr" xmltv_id="NationalGeographicWild.tr">National Geographic Wild</channel>
+  <channel site="turksatkablo.com.tr" site_id="3605" lang="tr" xmltv_id="NationalGeographic.tr">National Geographic</channel>
+  <channel site="turksatkablo.com.tr" site_id="3710" lang="tr" xmltv_id="">Kitchen TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="3711" lang="tr" xmltv_id="">TYT Türk</channel>
+  <channel site="turksatkablo.com.tr" site_id="3713" lang="tr" xmltv_id="">AS</channel>
+  <channel site="turksatkablo.com.tr" site_id="3714" lang="tr" xmltv_id="Tele1.tr">TELE 1</channel>
+  <channel site="turksatkablo.com.tr" site_id="3715" lang="tr" xmltv_id="">SpaceTOON</channel>
+  <channel site="turksatkablo.com.tr" site_id="3716" lang="tr" xmltv_id="">Lâlegül</channel>
+  <channel site="turksatkablo.com.tr" site_id="3801" lang="tr" xmltv_id="">Tinyteen</channel>
+  <channel site="turksatkablo.com.tr" site_id="3802" lang="tr" xmltv_id="">Langlab</channel>
+  <channel site="turksatkablo.com.tr" site_id="3803" lang="tr" xmltv_id="">Lingotoons</channel>
+  <channel site="turksatkablo.com.tr" site_id="3804" lang="tr" xmltv_id="ClassicalHarmony.uk">Classical Harmony</channel>
+  <channel site="turksatkablo.com.tr" site_id="3901" lang="tr" xmltv_id="SSport2.tr">S Sport2</channel>
+  <channel site="turksatkablo.com.tr" site_id="3902" lang="tr" xmltv_id="WSport.za">W-Sport</channel>
+  <channel site="turksatkablo.com.tr" site_id="3903" lang="tr" xmltv_id="NBATV.us">NBA TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="4003" lang="tr" xmltv_id="TV4.tr">TV 4</channel>
+  <channel site="turksatkablo.com.tr" site_id="4006" lang="tr" xmltv_id="">KRT TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="53502" lang="tr" xmltv_id="TV41.tr">TV41</channel>
+</channels>
