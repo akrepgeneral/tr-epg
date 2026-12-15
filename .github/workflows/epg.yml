@@ -1,9 +1,9 @@
 name: Update EPG
 
 on:
-  schedule:
-    - cron: '0 3 * * *'
   workflow_dispatch:
+  schedule:
+    - cron: '0 2 * * *'
 
 permissions:
   contents: write
@@ -16,25 +16,37 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '20'
 
-      - name: Grab TV+ EPG and Sync TR M3U
-        run: |
-          git clone --depth 1 https://github.com/iptv-org/epg.git
-          cd epg
-          npm install
-          npm run grab -- --channels=sites/tvplus.com.tr/tvplus.com.tr.channels.xml --days=2 --maxConnections=5 --output=../guide.xml
-          cd ..
-          rm -rf epg
-          curl -fsSL https://iptv-org.github.io/iptv/countries/tr.m3u -o tr.m3u
-          sed -i -E 's/(id|channel)="([^"@]+)@[^"]*"/\1="\2"/g' guide.xml
-          sed -i -E 's/tvg-id="([^"@]+)@[^"]*"/tvg-id="\1"/g' tr.m3u
+      - run: git clone --depth 1 https://github.com/iptv-org/epg.git epg-tool
 
-      - name: Commit files
+      - working-directory: epg-tool
+        run: npm install
+
+      - run: |
+          cp epg-tool/sites/turksatkablo.com.tr/turksatkablo.com.tr.channels.xml channels.xml
+          sed -i -E 's/@(SD|HD|4K)"/"/g' channels.xml
+
+      - working-directory: epg-tool
         run: |
+          npm run grab --- \
+            --channels=../channels.xml \
+            --output=../guide.xml \
+            --days=2 \
+            --maxConnections=1 \
+            --delay=500 \
+            --timeout=30000
+
+      - run: |
+          sed -i -E 's/@(SD|HD|4K)"/"/g' guide.xml
+          if [ -f tr.m3u ]; then
+            sed -i -E 's/@(SD|HD|4K)"/"/g' tr.m3u
+          fi
+
+      - run: |
+          rm -rf epg-tool
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add guide.xml tr.m3u
-          git commit -m "Update EPG and M3U" || exit 0
+          git add -A
+          git commit -m "Update Turksat EPG" || exit 0
           git push
-          
