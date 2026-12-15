@@ -16,14 +16,14 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Grab Digiturk EPG
         run: |
           git clone --depth 1 https://github.com/iptv-org/epg.git
           cd epg
           npm install
-          npm run grab -- --site=digiturk.com.tr --days=2 --output=../guide.xml
+          npm run grab -- --channels=sites/digiturk.com.tr/digiturk.com.tr.channels.xml --days=2 --output=../guide.xml
           cd ..
           rm -rf epg
 
@@ -34,3 +34,4 @@ jobs:
           git add guide.xml
           git commit -m "Update EPG" || exit 0
           git push
+          
