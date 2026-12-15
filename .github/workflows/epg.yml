@@ -11,6 +11,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
 
@@ -33,9 +34,9 @@ jobs:
             --channels=../channels.xml \
             --output=../guide.xml \
             --days=2 \
-            --maxConnections=1 \
-            --delay=500 \
-            --timeout=30000
+            --maxConnections=30 \
+            --delay=0 \
+            --timeout=10000
 
       - run: |
           sed -i -E 's/@(SD|HD|4K)"/"/g' guide.xml
@@ -50,3 +51,4 @@ jobs:
           git add -A
           git commit -m "Update Turksat EPG" || exit 0
           git push
+          
