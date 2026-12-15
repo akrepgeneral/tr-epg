@@ -18,23 +18,22 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Grab TR EPG
+      - name: Grab TV+ EPG and Sync TR M3U
         run: |
           git clone --depth 1 https://github.com/iptv-org/epg.git
           cd epg
           npm install
-          timeout 3m npm run grab -- --channels=sites/dsmart.com.tr/dsmart.com.tr.channels.xml --days=2 --maxConnections=10 --output=../guide.xml || true
-          if ! grep -q "<programme" ../guide.xml 2>/dev/null; then
-            timeout 3m npm run grab -- --channels=sites/tvplus.com.tr/tvplus.com.tr.channels.xml --days=2 --maxConnections=10 --output=../guide.xml || true
-          fi
+          timeout 6m npm run grab -- --channels=sites/tvplus.com.tr/tvplus.com.tr.channels.xml --days=2 --maxConnections=15 --output=../guide.xml || true
           cd ..
           rm -rf epg
+          curl -sL https://iptv-org.github.io/iptv/countries/tr.m3u -o tr.m3u
+          sed -i -E 's/(id|channel)="([^"@]+)@[^"]*"/\1="\2"/g' guide.xml
+          sed -i -E 's/tvg-id="([^"@]+)@[^"]*"/tvg-id="\1"/g' tr.m3u
 
-      - name: Commit guide.xml
+      - name: Commit files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add guide.xml
-          git commit -m "Update EPG" || exit 0
+          git add guide.xml tr.m3u
+          git commit -m "Update EPG and M3U" || exit 0
           git push
-          
