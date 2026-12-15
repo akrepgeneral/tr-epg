@@ -7,9 +7,12 @@ from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 
-SOURCES = [
+LOCAL_SOURCES = [
+    ("tvplus", "tvplus.xml"),
+]
+
+REMOTE_SOURCES = [
     ("epgshare01", ["https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"]),
-    ("epg.pw", ["https://epg.pw/xmltv/epg_TR.xml.gz", "https://epg.pw/xmltv/epg_TR.xml"]),
 ]
 
 TR_MAP = str.maketrans("İIıŞşĞğÜüÖöÇç", "iiissgguuoocc")
@@ -25,14 +28,30 @@ def normalize_name(name: str, strip_tv: bool = True) -> str:
         return ""
     s = name.translate(TR_MAP).lower()
     s = re.sub(r"@(sd|hd|fhd|uhd|4k)\b", "", s)
-    s = re.sub(r"\.(tr|qa|az|de|uk|us)\b", "", s)
+    s = re.sub(r"\.(tr|qa|az|de|uk|us|fr|cy)\b", "", s)
     s = re.sub(r"[\[\(].*?[\]\)]", "", s)
     s = re.sub(r"^(tr\s*[:|\-]\s*)", "", s)
-    s = re.sub(r"\b(fhd|uhd|hd|sd|4k|hevc|h265|yedek|backup)\b", "", s)
+    s = re.sub(r"\b(fhd|uhd|hd|sd|4k|hevc|h265|yedek|backup|turkiye|turkey)\b", "", s)
     s = re.sub(r"[^a-z0-9]", "", s)
     if strip_tv and len(s) >= 5 and s.endswith("tv"):
         s = s[:-2]
     return s
+
+
+def expand_compound_names(raw_names: list[str]) -> list[str]:
+    """TRT.3.-..SPOR.tr veya VIASAT.NATURE.-.HISTORY.tr gibi birlesik adlari parcalar."""
+    expanded = list(raw_names)
+    for name in raw_names:
+        cleaned = re.sub(r"\.(tr|qa|az|de|uk|us|fr|cy)\b", "", name, flags=re.IGNORECASE)
+        parts = [p.strip(" .-_") for p in re.split(r"\.\-+\.|/|\|", cleaned) if p.strip(" .-_")]
+        if len(parts) > 1:
+            expanded.extend(parts)
+            first_word = parts[0].replace(".", " ").split()[0]
+            for p in parts[1:]:
+                p_clean = p.replace(".", " ").strip()
+                if first_word and not p_clean.lower().startswith(first_word.lower()):
+                    expanded.append(f"{first_word} {p_clean}")
+    return expanded
 
 
 def clean_tvg_id(raw_id: str, fallback_title: str) -> str:
@@ -55,8 +74,8 @@ def load_aliases(path: str = "aliases.json") -> dict:
         return {}
 
 
-def fetch_xml(urls: list[str]) -> ET.Element | None:
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; tr-epg-bot/1.0)"}
+def fetch_remote_xml(urls: list[str]) -> ET.Element | None:
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
     for url in urls:
         try:
             req = urllib.request.Request(url, headers=headers)
@@ -70,46 +89,58 @@ def fetch_xml(urls: list[str]) -> ET.Element | None:
     return None
 
 
+def index_root(src_name: str, root: ET.Element, start_limit: str, end_limit: str) -> list[dict]:
+    progs_by_cid = {}
+    for prog in root.findall("programme"):
+        cid = prog.get("channel", "")
+        p_start = prog.get("start", "")[:14]
+        if cid and p_start and (start_limit <= p_start < end_limit):
+            progs_by_cid.setdefault(cid, []).append(prog)
+
+    entries = []
+    for ch in root.findall("channel"):
+        cid = ch.get("id", "")
+        if not cid:
+            continue
+        base_names = [cid] + [dn.text.strip() for dn in ch.findall("display-name") if dn.text]
+        all_names = expand_compound_names(base_names)
+        norms, nums = set(), set()
+        for rn in all_names:
+            norms.add(normalize_name(rn, strip_tv=False))
+            norms.add(normalize_name(rn, strip_tv=True))
+            nums.add(extract_numbers(rn))
+        norms.discard("")
+        entries.append({
+            "source": src_name,
+            "xml_id": cid,
+            "channel_el": ch,
+            "progs": progs_by_cid.get(cid, []),
+            "norms": norms,
+            "nums": nums,
+        })
+    print(f"[OK] {src_name}: {len(entries)} kanal indekslendi.")
+    return entries
+
+
 def build_pool() -> list[dict]:
     now_tr = datetime.now(TZ_TR)
     start_limit = (now_tr - timedelta(days=1)).strftime("%Y%m%d000000")
     end_limit = (now_tr + timedelta(days=2)).strftime("%Y%m%d000000")
 
     pool = []
-    for src_name, urls in SOURCES:
-        root = fetch_xml(urls)
-        if root is None:
-            continue
+    for src_name, file_path in LOCAL_SOURCES:
+        p = Path(file_path)
+        if p.exists():
+            try:
+                root = ET.parse(p).getroot()
+                pool.extend(index_root(src_name, root, start_limit, end_limit))
+            except Exception as exc:
+                print(f"[UYARI] {file_path} okunamadi: {exc}")
 
-        progs_by_cid = {}
-        for prog in root.findall("programme"):
-            cid = prog.get("channel", "")
-            p_start = prog.get("start", "")[:14]
-            if cid and p_start and (start_limit <= p_start < end_limit):
-                progs_by_cid.setdefault(cid, []).append(prog)
-
-        count = 0
-        for ch in root.findall("channel"):
-            cid = ch.get("id", "")
-            if not cid:
-                continue
-            raw_names = [cid] + [dn.text.strip() for dn in ch.findall("display-name") if dn.text]
-            norms, nums = set(), set()
-            for rn in raw_names:
-                norms.add(normalize_name(rn, strip_tv=False))
-                norms.add(normalize_name(rn, strip_tv=True))
-                nums.add(extract_numbers(rn))
-            norms.discard("")
-            pool.append({
-                "source": src_name,
-                "xml_id": cid,
-                "channel_el": ch,
-                "progs": progs_by_cid.get(cid, []),
-                "norms": norms,
-                "nums": nums,
-            })
-            count += 1
-        print(f"[OK] {src_name}: {count} kanal indekslendi.")
+    for src_name, urls in REMOTE_SOURCES:
+        root = fetch_remote_xml(urls)
+        if root is not None:
+            pool.extend(index_root(src_name, root, start_limit, end_limit))
     return pool
 
 
@@ -167,7 +198,7 @@ def main():
     used_ids = set()
     new_m3u = []
     unmatched = []
-    stats = {"epgshare01": 0, "epg.pw": 0}
+    stats = {}
 
     i = 0
     while i < len(lines):
@@ -185,7 +216,8 @@ def main():
 
             matched, score, info = match_channel(old_id, title, pool, aliases)
             if matched:
-                stats[matched["source"]] += 1
+                src = matched["source"]
+                stats[src] = stats.get(src, 0) + 1
                 if canonical_id not in used_ids:
                     used_ids.add(canonical_id)
                     ch_copy = ET.Element("channel", {"id": canonical_id})
@@ -220,7 +252,7 @@ def main():
     ET.indent(out_tv, space="  ")
     ET.ElementTree(out_tv).write("guide.xml", encoding="utf-8", xml_declaration=True)
 
-    print(f"=== OZET: {len(used_ids)} kanal islendi (epgshare01: {stats['epgshare01']}, epg.pw: {stats['epg.pw']}) ===")
+    print(f"=== OZET: {len(used_ids)} kanal islendi ({stats}) ===")
     if unmatched:
         print("=== ESLESMEYEN KANALLAR ===")
         for title, cid, score, closest in unmatched:
