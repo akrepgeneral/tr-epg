@@ -39,7 +39,6 @@ def normalize_name(name: str, strip_tv: bool = True) -> str:
 
 
 def expand_compound_names(raw_names: list[str]) -> list[str]:
-    """TRT.3.-..SPOR.tr veya VIASAT.NATURE.-.HISTORY.tr gibi birlesik adlari parcalar."""
     expanded = list(raw_names)
     for name in raw_names:
         cleaned = re.sub(r"\.(tr|qa|az|de|uk|us|fr|cy)\b", "", name, flags=re.IGNORECASE)
@@ -91,17 +90,24 @@ def fetch_remote_xml(urls: list[str]) -> ET.Element | None:
 
 def index_root(src_name: str, root: ET.Element, start_limit: str, end_limit: str) -> list[dict]:
     progs_by_cid = {}
+    total_progs = 0
     for prog in root.findall("programme"):
         cid = prog.get("channel", "")
         p_start = prog.get("start", "")[:14]
         if cid and p_start and (start_limit <= p_start < end_limit):
             progs_by_cid.setdefault(cid, []).append(prog)
+            total_progs += 1
 
     entries = []
+    non_empty = 0
     for ch in root.findall("channel"):
         cid = ch.get("id", "")
         if not cid:
             continue
+        progs = progs_by_cid.get(cid, [])
+        if not progs:
+            continue  # Program akisi bos olan kanal kabuklarini havuza alma
+        non_empty += 1
         base_names = [cid] + [dn.text.strip() for dn in ch.findall("display-name") if dn.text]
         all_names = expand_compound_names(base_names)
         norms, nums = set(), set()
@@ -114,11 +120,11 @@ def index_root(src_name: str, root: ET.Element, start_limit: str, end_limit: str
             "source": src_name,
             "xml_id": cid,
             "channel_el": ch,
-            "progs": progs_by_cid.get(cid, []),
+            "progs": progs,
             "norms": norms,
             "nums": nums,
         })
-    print(f"[OK] {src_name}: {len(entries)} kanal indekslendi.")
+    print(f"[OK] {src_name}: {non_empty} dolu kanal, {total_progs} program indekslendi.")
     return entries
 
 
@@ -171,13 +177,12 @@ def match_channel(m3u_id: str, m3u_title: str, pool: list[dict], aliases: dict):
         for tn in target_norms:
             for en in entry["norms"]:
                 score = SequenceMatcher(None, tn, en).ratio()
-                weighted = score + (0.02 if entry["progs"] else 0.0)
-                if weighted > best_score:
-                    best_score = weighted
+                if score > best_score:
+                    best_score = score
                     best_entry = entry
 
     if best_entry and best_score >= 0.86:
-        return best_entry, round(min(best_score, 1.0), 2), "fuzzy"
+        return best_entry, round(best_score, 2), "fuzzy"
 
     closest = f"{best_entry['source']}:{best_entry['xml_id']}" if best_entry else "yok"
     return None, round(best_score, 2), closest
@@ -191,7 +196,7 @@ def main():
     aliases = load_aliases()
     pool = build_pool()
     if not pool:
-        raise RuntimeError("Hicbir EPG kaynagindan veri cekilemedi.")
+        raise RuntimeError("Hicbir EPG kaynagindan dolu program verisi cekilemedi.")
 
     lines = m3u_path.read_text(encoding="utf-8").splitlines()
     out_tv = ET.Element("tv", {"generator-info-name": "akrepgeneral-tr-epg"})
@@ -252,7 +257,7 @@ def main():
     ET.indent(out_tv, space="  ")
     ET.ElementTree(out_tv).write("guide.xml", encoding="utf-8", xml_declaration=True)
 
-    print(f"=== OZET: {len(used_ids)} kanal islendi ({stats}) ===")
+    print(f"=== OZET: {len(used_ids)} dolu kanal islendi ({stats}) ===")
     if unmatched:
         print("=== ESLESMEYEN KANALLAR ===")
         for title, cid, score, closest in unmatched:
@@ -261,3 +266,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
