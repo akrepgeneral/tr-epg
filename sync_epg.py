@@ -1,6 +1,7 @@
 import gzip
 import json
 import re
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -14,6 +15,12 @@ LOCAL_SOURCES = [
 REMOTE_SOURCES = [
     ("epgshare01", ["https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"]),
 ]
+
+DVR_PREFIXES = (
+    "trt", "atv", "star", "show", "kanald", "tv8", "now", "fox",
+    "haberturk", "ntv", "cnnturk", "ahaber", "trthaber", "sozcu",
+    "halk", "tele1", "ulke", "24tv", "kanal7", "beyaz", "teve2", "a2"
+)
 
 TR_MAP = str.maketrans("İIıŞşĞğÜüÖöÇç", "iiissgguuoocc")
 TZ_TR = timezone(timedelta(hours=3))
@@ -61,14 +68,20 @@ def clean_tvg_id(raw_id: str, fallback_title: str) -> str:
     return f"{norm}.tr" if norm else "unknown.tr"
 
 
-def apply_catchup_tags(line: str) -> str:
+def apply_catchup_tags(line: str, canonical_id: str, title: str, stream_url: str) -> str:
     line = re.sub(r'\s*(?:tvg-rec|catchup|catchup-days|catchup-source)="[^"]*"', "", line)
-    return re.sub(
-        r'^#EXTINF:([^\s,]*)',
-        r'#EXTINF:\1 tvg-rec="1" catchup="shift" catchup-days="1"',
-        line,
-        count=1,
-    )
+    norm_id = normalize_name(canonical_id, strip_tv=False)
+    norm_title = normalize_name(title, strip_tv=False)
+    if any(norm_id.startswith(p) or norm_title.startswith(p) for p in DVR_PREFIXES):
+        encoded_u = urllib.parse.quote(stream_url.strip(), safe="")
+        src = f"http://127.0.0.1:8787/dvr?u={encoded_u}&utc={{utc}}&utcend={{utcend}}&start={{start}}&end={{end}}"
+        line = re.sub(
+            r'^#EXTINF:([^\s,]*)',
+            rf'#EXTINF:\1 tvg-rec="1" catchup="default" catchup-days="1" catchup-source="{src}"',
+            line,
+            count=1,
+        )
+    return line
 
 
 def load_aliases(path: str = "aliases.json") -> dict:
@@ -223,13 +236,15 @@ def main():
             old_id = id_match.group(1) if id_match else ""
             title = line.rsplit(",", 1)[-1].strip()
             canonical_id = clean_tvg_id(old_id, title)
+            stream_url = lines[i + 1] if i + 1 < len(lines) else ""
 
             if id_match:
                 line = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{canonical_id}"', line)
             else:
                 line = re.sub(r'^#EXTINF:([^\s,]*)', rf'#EXTINF:\1 tvg-id="{canonical_id}"', line, count=1)
 
-            line = apply_catchup_tags(line)
+            if stream_url:
+                line = apply_catchup_tags(line, canonical_id, title, stream_url)
 
             matched, score, info = match_channel(old_id, title, pool, aliases)
             if matched:
