@@ -1770,10 +1770,6 @@
   <channel id="ASTV.tr">
     <display-name>AS TV</display-name>
   </channel>
-  <programme start="20261218220000 +0000" stop="20261219050000 +0000" channel="ASTV.tr">
-    <title lang="tr">Tekrar Programlar</title>
-    <category lang="tr">Haber</category>
-  </programme>
   <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="ASTV.tr">
     <title lang="tr">Günebakan</title>
     <desc lang="tr">Tuncay Aktaş'ın sunduğu programda, kültür sanat dünyasında yaşanan gelişmeler ekrana taşınıyor. Müzisyenler, yazarlar ve sanat dünyasının sevilen isimleriyle, müzik ve sohbet dolu söyleşiler gerçekleştiriliyor.</desc>
@@ -6870,686 +6866,196 @@
     <title lang="tr">Gumball'ın Muhteşem Tuhaf Dünyası</title>
   </programme>
   <channel id="CNNTurk.tr">
-    <display-name>CNN TÜRK HD</display-name>
+    <display-name>CNN TÜRK</display-name>
   </channel>
-  <programme start="20261217000000 +0300" stop="20261217030000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Tarafsız Bölge</title>
-  </programme>
-  <programme start="20261217030000 +0300" stop="20261217060000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gece Haberleri</title>
-  </programme>
-  <programme start="20261217060000 +0300" stop="20261217090000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">A'dan Z'ye</title>
-  </programme>
-  <programme start="20261217090000 +0300" stop="20261217120000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gündem</title>
-  </programme>
-  <programme start="20261217120000 +0300" stop="20261217140000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gün Ortası</title>
-  </programme>
-  <programme start="20261217140000 +0300" stop="20261217160000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Bugün</title>
-  </programme>
-  <programme start="20261217160000 +0300" stop="20261217180000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Günlük</title>
-  </programme>
-  <programme start="20261217180000 +0300" stop="20261217204500 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Ana Haber</title>
-  </programme>
-  <programme start="20261217204500 +0300" stop="20261218000000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gece Görüşü</title>
-  </programme>
-  <programme start="20261218000000 +0300" stop="20261218020000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gece Haberleri</title>
-  </programme>
-  <programme start="20261218020000 +0300" stop="20261218060000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gece Görüşü</title>
-  </programme>
-  <programme start="20261218060000 +0300" stop="20261218090000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">A'dan Z'ye</title>
-  </programme>
-  <programme start="20261218090000 +0300" stop="20261218120000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gündem</title>
-  </programme>
-  <programme start="20261218120000 +0300" stop="20261218140000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gün Ortası</title>
-  </programme>
-  <programme start="20261218140000 +0300" stop="20261218160000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Bugün</title>
-  </programme>
-  <programme start="20261218160000 +0300" stop="20261218180000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Günlük</title>
-  </programme>
-  <programme start="20261218180000 +0300" stop="20261218204500 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Ana Haber</title>
-  </programme>
-  <programme start="20261218204500 +0300" stop="20261219010000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Akıl Çemberi</title>
-  </programme>
-  <programme start="20261219010000 +0300" stop="20261219021500 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Gece Haberleri</title>
-  </programme>
-  <programme start="20261219021500 +0300" stop="20261219060000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Akıl Çemberi</title>
-  </programme>
-  <programme start="20261219060000 +0300" stop="20261219070000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Haber</title>
-  </programme>
-  <programme start="20261219070000 +0300" stop="20261219090000 +0300" channel="CNNTurk.tr">
+  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="CNNTurk.tr">
     <title lang="tr">Güne Merhaba Hafta Sonu</title>
+    <desc lang="tr">Güne Merhaba Hafta Sonu’nda, hafta sonu gazetelerinin öne çıkan haberlerinin ardından kültür-sanat, spor ve siyaset gündeminin önemli konuları detaylı olarak ele alınıyor. Program, izleyicilerin CNN Türk sosyal paylaşım sitelerindeki katılımıyla şekilleniyor.</desc>
+    <category lang="tr">Haber</category>
   </programme>
-  <programme start="20261219090000 +0300" stop="20261219093000 +0300" channel="CNNTurk.tr">
+  <programme start="20261219060000 +0000" stop="20261219064800 +0000" channel="CNNTurk.tr">
     <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
   </programme>
-  <programme start="20261219093000 +0300" stop="20261219113000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">Çalışan Türkiye</title>
+  <programme start="20261219064800 +0000" stop="20261219065600 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Kalitesi</title>
+    <desc lang="tr">Türkiye'de ve dünyada hava kirliliğinin boyutları, güncel hava kalitesi verileriyle CNN TÜRK ekranlarında. Hava kirliliğinin nedenleri, insan sağlığına etkileri ve alınabilecek önlemler mercek altına alınıyor.</desc>
+    <category lang="tr">Haber</category>
   </programme>
-  <programme start="20261219113000 +0300" stop="20261219120000 +0300" channel="CNNTurk.tr">
+  <programme start="20261219065600 +0000" stop="20261219070000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Kış Havası</title>
+    <desc lang="tr">Kış mevsiminin yaşam üzerindeki etkileri ve mevsime özgü gelişmeler ele alınıyor. Soğuk havalara ilişkin merak edilen konular ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219075300 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hafta Sonu</title>
+    <desc lang="tr">Haftayı mutlu sonla bitiren program Hafta Sonu'nda, hayata renk katan ya da gündemi etkileyen siyasi olaylar, Hakan Çelik'in gündemdeki isimlerle yaptığı sohbetlerle ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219075300 +0000" stop="20261219080000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219085300 +0000" channel="CNNTurk.tr">
     <title lang="tr">Yeşil Doğa</title>
+    <desc lang="tr">Yeşil Doğa kuşağında, çevre sorunları üzerine yoğunlaşılıyor. İslamoğlu, susuzluk, kuraklık, orman yangınları, bio çeşitlilik gibi konuları Anadolu'nun dört bir yanından uzman görüşleri ve halk röportajlarıyla aktarıyor.</desc>
+    <category lang="tr">Haber</category>
   </programme>
-  <programme start="20261219120000 +0300" stop="20261219170000 +0300" channel="CNNTurk.tr">
+  <programme start="20261219085300 +0000" stop="20261219090000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219094900 +0000" channel="CNNTurk.tr">
     <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
   </programme>
-  <programme start="20261219170000 +0300" stop="20261219180000 +0300" channel="CNNTurk.tr">
+  <programme start="20261219094900 +0000" stop="20261219095700 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Kış Havası</title>
+    <desc lang="tr">Kış mevsiminin yaşam üzerindeki etkileri ve mevsime özgü gelişmeler ele alınıyor. Soğuk havalara ilişkin merak edilen konular ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219095700 +0000" stop="20261219100000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219104900 +0000" channel="CNNTurk.tr">
     <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
   </programme>
-  <programme start="20261219180000 +0300" stop="20261219204500 +0300" channel="CNNTurk.tr">
+  <programme start="20261219104900 +0000" stop="20261219105300 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Kalitesi</title>
+    <desc lang="tr">Türkiye'de ve dünyada hava kirliliğinin boyutları, güncel hava kalitesi verileriyle CNN TÜRK ekranlarında. Hava kirliliğinin nedenleri, insan sağlığına etkileri ve alınabilecek önlemler mercek altına alınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219105300 +0000" stop="20261219110000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219115300 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219115300 +0000" stop="20261219120000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Kış Havası</title>
+    <desc lang="tr">Kış mevsiminin yaşam üzerindeki etkileri ve mevsime özgü gelişmeler ele alınıyor. Soğuk havalara ilişkin merak edilen konular ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219125200 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219125200 +0000" stop="20261219125600 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Kış Havası</title>
+    <desc lang="tr">Kış mevsiminin yaşam üzerindeki etkileri ve mevsime özgü gelişmeler ele alınıyor. Soğuk havalara ilişkin merak edilen konular ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219125600 +0000" stop="20261219130000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219135300 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219135300 +0000" stop="20261219140000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219145600 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyiciye taşınıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlerin aktarıldığı programda, hava-yol durumu güncellemeleri de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219145600 +0000" stop="20261219150000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219153800 +0000" channel="CNNTurk.tr">
     <title lang="tr">Hafta Sonu Ana Haber</title>
-  </programme>
-  <programme start="20261219204500 +0300" stop="20261220010000 +0300" channel="CNNTurk.tr">
-    <title lang="tr">CNN TÜRK Masası</title>
-  </programme>
-  <channel id="DisneyJr.tr">
-    <display-name>DISNEY JUNIOR</display-name>
-  </channel>
-  <programme start="20261217215000 +0000" stop="20261217221500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Mickey ve arkadaşları, Cadılar Bayramı'nı kutluyor.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261217221500 +0000" stop="20261217223500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler: Sü-perrr Güçlü</title>
-    <desc lang="tr">Wiggles bir arkadaş edinir. Wiggles sapıtır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261217223500 +0000" stop="20261217225500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler: Sü-perrr Güçlü</title>
-    <desc lang="tr">Hırsız Kedi evi çalar. Laboratuvar Faresi, maketi tekmeler.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261217225500 +0000" stop="20261217231500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler</title>
-    <desc lang="tr">Mega Fare, kedileri kovalar. Kediler Willa'yı ziyaret eder.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261217231500 +0000" stop="20261217233000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler: Sü-perrr Güçlü</title>
-    <desc lang="tr">Kittydale kayganlaşır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261217233000 +0000" stop="20261217235000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Spideyler Noel Baba'yı kurtarır. Hanuka krepleri kaybolur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261217235000 +0000" stop="20261218001500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Spidey, Moon Girl'le buluşur. Hulk sincaba dönüşür.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218001500 +0000" stop="20261218004500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Spidey, Thing'le ekip olur. Spidey'nin aracı elinden alınır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218004500 +0000" stop="20261218010500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Robogobo</title>
-    <desc lang="tr">Shelly atari salonunu kurtarır. Allie süper kovboy kız olur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218010500 +0000" stop="20261218013000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Robogobo</title>
-    <desc lang="tr">Dax bir fili kurtarır. Booster bir bağış yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218015500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Robogobo</title>
-    <desc lang="tr">Pupsicle pizza çalar. RoboGobo, Hopper'a yardım eder.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218015500 +0000" stop="20261218020000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218021000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218021000 +0000" stop="20261218021500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218021500 +0000" stop="20261218022000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218022000 +0000" stop="20261218022500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218022500 +0000" stop="20261218023500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218023500 +0000" stop="20261218024000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218024000 +0000" stop="20261218024500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218024500 +0000" stop="20261218025500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218025500 +0000" stop="20261218030000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218031000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218031000 +0000" stop="20261218033500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Ekip, Kocaayak'a yardım eder. Gobby'nin dinosu robot yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218033500 +0000" stop="20261218040000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Kötüler, dinozora dönüşür. WEB-STER kötü yola sapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218042500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Marslı Mickey'nin düşen gemi tamirine herkes yardım eder.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218042500 +0000" stop="20261218045000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Prenses Sofia: Kraliyet Sihri</title>
-    <desc lang="tr">Amber dışlanmış hisseder. Layla, Amber'le arkadaş olur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218045000 +0000" stop="20261218051500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler</title>
-    <desc lang="tr">Zsa-Zsa'nın ses değiştiricisi var. Buddy ve Sparks barışır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218051500 +0000" stop="20261218052500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bingo pavlova yiyebilsin diye çocuklar kafecilik oynar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218052500 +0000" stop="20261218053000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey çamurlu ayaklarıyla eve girer.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218053000 +0000" stop="20261218054000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey ve Bingo çamurdan pizza yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218054000 +0000" stop="20261218054500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey ve annesinin 'Araba sürmece' oynamak için beş dakikaları vardır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218054500 +0000" stop="20261218055500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey ve Bingo'nun görünmez arkadaşı dev Tina ile tanışın.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218055500 +0000" stop="20261218060000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey, müşterisi Bingo'ya şimdiye kadarki en iyi turu vadeder!</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218060000 +0000" stop="20261218061000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey ve Bingo, Muffin ve Socks ile görüntülü konuşur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218061000 +0000" stop="20261218063500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Spidey and His Amazing Friends: Spidey and Iron Man: Avengers Team Up!</title>
-    <desc lang="tr">Spidey, Iron Man ve Avengers birlik olur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218063500 +0000" stop="20261218065000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Lizard böcekleri dev yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218065000 +0000" stop="20261218070000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Sandman Central Park'ta.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218070000 +0000" stop="20261218072500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Minnie, Daisy ve Goofy kraliyet şövalyesi olmayı öğreniyor.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218072500 +0000" stop="20261218075000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Mickey ve arkadaşları, Chip ve Dale'a yardım ediyor.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218075000 +0000" stop="20261218075500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218075500 +0000" stop="20261218080500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218080500 +0000" stop="20261218081000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218081000 +0000" stop="20261218082000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218082000 +0000" stop="20261218082500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218082500 +0000" stop="20261218083000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218083000 +0000" stop="20261218084000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218084000 +0000" stop="20261218084500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218084500 +0000" stop="20261218091000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Prenses Sofia: Kraliyet Sihri</title>
-    <desc lang="tr">Sofia'nın büyülü mücadelesi. Layla'nın kelebek kanatları.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218091000 +0000" stop="20261218093500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler</title>
-    <desc lang="tr">Wiggles kandırılır. Hırsız Kedi ve Sassy ortalığı dağıtır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218093500 +0000" stop="20261218100000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Spidey and His Amazing Friends: Spidey and Iron Man: Avengers Team Up!</title>
-    <desc lang="tr">Spidey, Iron Man ve Avengers birlik olur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218100000 +0000" stop="20261218101500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Lizard böcekleri dev yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218101500 +0000" stop="20261218102500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Sandman Central Park'ta.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218102500 +0000" stop="20261218103500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218103500 +0000" stop="20261218104000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218104000 +0000" stop="20261218105000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218105000 +0000" stop="20261218105500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218105500 +0000" stop="20261218110500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218110500 +0000" stop="20261218111000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218111000 +0000" stop="20261218112000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218112000 +0000" stop="20261218112500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218112500 +0000" stop="20261218115000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Sihirbaz Pete’in kulübesini onarmak için şeker toplarlar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218115000 +0000" stop="20261218121500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler</title>
-    <desc lang="tr">Glamsters sebzeleri çalar. Ahtapot Sakızlar iş başında!</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218121500 +0000" stop="20261218124000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Prenses Sofia: Kraliyet Sihri</title>
-    <desc lang="tr">Clover, Pepper'la tanışır. James, Sofia'nın asasını kırar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218124000 +0000" stop="20261218130500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Spidey and His Amazing Friends: Spidey and Iron Man: Avengers Team Up!</title>
-    <desc lang="tr">Spidey, Iron Man ve Avengers birlik olur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218130500 +0000" stop="20261218132000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Lizard böcekleri dev yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218132000 +0000" stop="20261218133000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Sandman Central Park'ta.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218133000 +0000" stop="20261218134500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Yeşil Cin, Peter'ın kolyesini çalar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218134500 +0000" stop="20261218135500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218135500 +0000" stop="20261218140000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218141000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218141000 +0000" stop="20261218141500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218141500 +0000" stop="20261218142500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218142500 +0000" stop="20261218143000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218143000 +0000" stop="20261218144000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218144000 +0000" stop="20261218150500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Mickey ve arkadaşları Clarabelle'ye yeni kümes inşa eder.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218150500 +0000" stop="20261218153000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Mickey ve arkadaşları Donald’ın kayıp oyuncak aslanını arar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218153000 +0000" stop="20261218155500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Prenses Sofia: Kraliyet Sihri</title>
-    <desc lang="tr">Sofia'nın kraliyet sihir okulundaki ilk günü.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218155500 +0000" stop="20261218162000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Spidey and His Amazing Friends: Spidey and Iron Man: Avengers Team Up!</title>
-    <desc lang="tr">Spidey, Iron Man ve Avengers birlik olur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218162000 +0000" stop="20261218163500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Electro, Tony'nin evini işgal eder.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218163500 +0000" stop="20261218165000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Lizard böcekleri dev yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218165000 +0000" stop="20261218170000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Sandman Central Park'ta.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218172500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Daisy’nin arkadaşları sesinin iyileşmesi için ona çay verir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218172500 +0000" stop="20261218173000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey ve Bingo, Babanın iki farklı oyun oynamasını ister.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218173000 +0000" stop="20261218174000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218174000 +0000" stop="20261218174500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey, ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218174500 +0000" stop="20261218175500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Bluey ve Bingo, Babanın kendilerine kalmasını isterler!</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218175500 +0000" stop="20261218180000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218181000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey, ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218181000 +0000" stop="20261218181500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">Baba, Bluey'nin yüzüne tüylerini saçmakla suçlanır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218181500 +0000" stop="20261218182500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218182500 +0000" stop="20261218185000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Spidey and His Amazing Friends: Spidey and Iron Man: Avengers Team Up!</title>
-    <desc lang="tr">Spidey, Iron Man ve Avengers birlik olur.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218185000 +0000" stop="20261218190500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Lizard böcekleri dev yapar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218190500 +0000" stop="20261218191500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-    <desc lang="tr">Sandman Central Park'ta.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218191500 +0000" stop="20261218194000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler: Sü-perrr Güçlü</title>
-    <desc lang="tr">Kittydale'de bir garip yağmur. Süper Kediler yarışı kurtarır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218194000 +0000" stop="20261218200500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Süper Kediler: Sü-perrr Güçlü</title>
-    <desc lang="tr">Sparks, korkusunu yener. Lab Faresi, Balık Kroketi çalar.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218200500 +0000" stop="20261218203000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Patinşaat</title>
-    <desc lang="tr">Köpişçiler bir yangını söndürür ve bir dükkan inşa ederler.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218203000 +0000" stop="20261218204000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218204000 +0000" stop="20261218204500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218204500 +0000" stop="20261218205500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218205500 +0000" stop="20261218210000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218210000 +0000" stop="20261218211000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218211000 +0000" stop="20261218211500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218211500 +0000" stop="20261218212500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Bluey</title>
-    <desc lang="tr">6 yaşında bir çoban köpeği olan Bluey ailesiyle her günü bir maceraya dönüştürmektedir.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218212500 +0000" stop="20261218215000 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Fare Aletleri, sincap yuvalarını onarmaya yardım eder.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261218215000 +0000" stop="20261218221500 +0000" channel="DisneyJr.tr">
-    <title lang="tr">Mickey'nin Kulüp Evi+</title>
-    <desc lang="tr">Mickey, Daisylocks’un evine dönmesine yardımcı olur.</desc>
-    <category lang="tr">Çocuk</category>
+    <desc lang="tr">Hafta Sonu Ana Haber'de dünyadan sıcak gelişmeler, son dakika bilgileri, gözden kaçanlar, perde arkasında kalanlar, canlı yayınlar, farklı konular özel konuklarla ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219153800 +0000" stop="20261219154500 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Kalitesi</title>
+    <desc lang="tr">Türkiye'de ve dünyada hava kirliliğinin boyutları, güncel hava kalitesi verileriyle CNN TÜRK ekranlarında. Hava kirliliğinin nedenleri, insan sağlığına etkileri ve alınabilecek önlemler mercek altına alınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219154500 +0000" stop="20261219162300 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hafta Sonu Ana Haber</title>
+    <desc lang="tr">Hafta Sonu Ana Haber'de dünyadan sıcak gelişmeler, son dakika bilgileri, gözden kaçanlar, perde arkasında kalanlar, canlı yayınlar, farklı konular özel konuklarla ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219162300 +0000" stop="20261219163000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Kış Havası</title>
+    <desc lang="tr">Kış mevsiminin yaşam üzerindeki etkileri ve mevsime özgü gelişmeler ele alınıyor. Soğuk havalara ilişkin merak edilen konular ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219173700 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hafta Sonu Ana Haber</title>
+    <desc lang="tr">Hafta Sonu Ana Haber'de dünyadan sıcak gelişmeler, son dakika bilgileri, gözden kaçanlar, perde arkasında kalanlar, canlı yayınlar, farklı konular özel konuklarla ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219173700 +0000" stop="20261219174500 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219174500 +0000" stop="20261219213000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">CNN Türk Masası</title>
+    <desc lang="tr">Gündemdeki önemli gelişmeler alanında uzman konuklarla birlikte tüm yönleriyle değerlendiriliyor.</desc>
+    <category lang="tr">Tartışma</category>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219215700 +0000" channel="CNNTurk.tr">
+    <title lang="tr">CNN Türk Masası</title>
+    <desc lang="tr">Gündemdeki önemli gelişmeler alanında uzman konuklarla birlikte tüm yönleriyle değerlendiriliyor.</desc>
+    <category lang="tr">Tartışma</category>
+  </programme>
+  <programme start="20261219215700 +0000" stop="20261219220000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219225800 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Gece Haberleri</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmelerin ayrıntıları izleyicilere aktarılıyor. Siyasetten ekonomiye, spordan sanata, gündemi oluşturan haberlere yer verilen programda, hava yol durumuna ilişkin güncel bilgiler de ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219225800 +0000" stop="20261219230000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219235700 +0000" channel="CNNTurk.tr">
+    <title lang="tr">CNN Türk Masası</title>
+    <desc lang="tr">Gündemdeki önemli gelişmeler alanında uzman konuklarla birlikte tüm yönleriyle değerlendiriliyor.</desc>
+    <category lang="tr">Tartışma</category>
+  </programme>
+  <programme start="20261219235700 +0000" stop="20261220000000 +0000" channel="CNNTurk.tr">
+    <title lang="tr">Hava Durumu</title>
+    <desc lang="tr">Türkiye ile dünyadan bazı merkezlerin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair belli aralıklarla bilgilendiriliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
   </programme>
   <channel id="DiyanetTV.tr">
     <display-name>DİYANET TV</display-name>
   </channel>
-  <programme start="20261217210000 +0000" stop="20261217223000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Yeni Güne Merhaba</title>
-    <desc lang="tr">Birbirinden değerli konukların ve alanında uzman isimlerin ağırlandığı programda, izleyicilerin hayatını kolaylaştıracak öneriler ve fikirler sunuluyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261217223000 +0000" stop="20261217234500 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Mavera</title>
-    <desc lang="tr">Tarihteki ilk Alperenlerin hikayesi Mavera, Yusuf Hemedani tarafından Bağdat'a gönderilen Hace Ahmed Yesevi'nin o dönem adeta küçük bir dünya olan Bağdat'ta verdiği dirlik ve beraberliğin mücadelesini konu alıyor. Hâce'nin hikmetli nefesi insanların ruhuna dokundukça, saflar belirginleşiyor. Bir tarafta onu Bağdat'tan göndermek isteyenlerin kurduğu fitne mahfili; diğer tarafta ise Hâce Ahmed'in Alp bileğiyle koruyup, Eren yüreğiyle kucaklayacağı insanlar...</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261217234500 +0000" stop="20261218000000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Mecelle Medeniyeti</title>
-    <desc lang="tr">Mecelle'nin Osmanlı hukuk sistemi içindeki yeri açıklanıyor, Mecelle'nin günümüze yansımaları ve karşılaştırmalı hukuk gibi temel konular ele alınıyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Diyanet Ana Haber</title>
-    <desc lang="tr">Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata, Türkiye ve dünya gündemine ilişkin önemli gelişmeler ekrana geliyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218013000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Medya Okuryazarlığı</title>
-    <desc lang="tr">Akademisyenler, uzmanlar ve alanın yetkin isimlerinin konuk olduğu programda; geleneksel medyadan dijital platformlara, sosyal medya dinamiklerinden reklam ve oyunlara kadar değişen iletişim düzeni ele alınıyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218021500 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Hz. Ömer</title>
-    <desc lang="tr">Hz. Ömer'in cesareti, adaleti ve tevhid mücadelesi uğruna yaşadığı büyük tanıklık seyirciyle buluşturuluyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218021500 +0000" stop="20261218023000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Osmanlı Padişahları</title>
-    <desc lang="tr">Medeniyetimizi ve kültürümüzü ilmek ilmek işleyen ve onlara büyük bir kimlik kazandıran Osmanlı Padişahları çizginin birleştirici gücü ile ekranlara geliyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Din Hizmetine Adanmış Ömürler</title>
-    <desc lang="tr">Türkiye'nin çeşitli yerlerinde Diyanet İşleri Başkanlığı bünyesinde uzun yıllar görev yapmış, emekli din görevlilerimizin hayat hikayeleri ekrana geliyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Kuran Öğreniyorum</title>
-    <desc lang="tr">Kur'an-ı Kerim okumayı sıfırdan öğrenmek isteyenler için hazırlanan programda, harflerin çıkış yerlerinden (mahreç) başlanarak kelime okumalarına, tecvid kurallarına ve kısa surelerin talimine kadar kademeli bir eğitim sunuluyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218034500 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Tesbihat</title>
-    <desc lang="tr">O halde onların söylediklerine sabret ve güneşin doğuşundan önce de, batışından önce de Rabbini hamd ederek tesbih et</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218034500 +0000" stop="20261218040000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Esma-i Hüsna</title>
-    <desc lang="tr">Esma-i Hüsna programı Allah'ın güzel isimlerini ekrana taşıyor. Allah'ın güzel isimlerinin anlamlarını ve derinliğini sizlerle paylaşıyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="DiyanetTV.tr">
-    <title lang="tr">Mukabele</title>
-    <desc lang="tr">Kur'an-ı Kerim'den her gün bir cüzün okunduğu programda, her ay Kur'an-ı Kerim'in tamamı hatmediliyor. Mukabele, izleyicilere Kur'an-ı Kerim'i okumayı ve anlamayı öğretiyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="DiyanetTV.tr">
     <title lang="tr">Diyanete Soralım</title>
     <desc lang="tr">İzleyicilerden gelen dini sorular Din İşleri Yüksek Kurulu uzmanları tarafından cevaplanıyor.</desc>
@@ -7693,6 +7199,71 @@
   <programme start="20261218210000 +0000" stop="20261218223000 +0000" channel="DiyanetTV.tr">
     <title lang="tr">Yeni Güne Merhaba</title>
     <desc lang="tr">Birbirinden değerli konukların ve alanında uzman isimlerin ağırlandığı programda, izleyicilerin hayatını kolaylaştıracak öneriler ve fikirler sunuluyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Hatırda Kalanlar</title>
+    <desc lang="tr">Anadolu'nun köy ve kasabalarında yaşayan farklı kültürlere sahip insanların hayatına dair unutulmaz hatıralar, hikayeler ve gelenekler ekranlara getiriliyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Doğu Batı Arasında</title>
+    <desc lang="tr">Sunuculuğunu Akademisyen Tahir Yıldız'ın gerçekleştirdiği programda, sömürgecilik, oryantalizm, hukuk, kimlik, modernite ve daha pek çok konu, alanında uzman konuklarla birlikte ele alınıyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Diyanet Ana Haber</title>
+    <desc lang="tr">Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata, Türkiye ve dünya gündemine ilişkin önemli gelişmeler ekrana geliyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Engel Ve Azim</title>
+    <desc lang="tr">Engelli bireylerin yaşadıkları zorluklar, hayata karşı verdikleri mücadeleler ve ulaştıkları başarılar, Engel ve Azim'de ekrana taşınıyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Gençlik Makamı</title>
+    <desc lang="tr">Gençlerin enerjisi ile tasavvuf musikisinin zarafeti bir araya getirilerek ilahiler, ezgiler ve samimi sohbetler ekrana taşınıyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219021500 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Hz. Ömer</title>
+    <desc lang="tr">Hz. Ömer'in cesareti, adaleti ve tevhid mücadelesi uğruna yaşadığı büyük tanıklık seyirciyle buluşturuluyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219021500 +0000" stop="20261219023000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Kardeş Vatanlar</title>
+    <desc lang="tr">Programda Balkanlar, Orta Asya, Kafkasya ve Afrika'daki dost ve kardeş ülkelerin tarihi mirası, dini yapıları ve kültürel dokusu ele alınır.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Riyazüs Salihin Okumaları</title>
+    <desc lang="tr">Prof. Dr. Halil İbrahim Kutlay'ın anlatımı ile İmam Nevevi tarafından kaleme alınan Riyâzü's Sâlihîn eserinin okumaları yapılıyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Bir Ömürlük Seyahat Evliya Çelebi</title>
+    <desc lang="tr">Bir seyyah, 47 ülke, 257 şehir, bir eser ve 50 yıl... Hepsi Bir Ömürlük Seyahat Evliya Çelebi programında...</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219033000 +0000" stop="20261219034500 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Tesbihat</title>
+    <desc lang="tr">O halde onların söylediklerine sabret ve güneşin doğuşundan önce de, batışından önce de Rabbini hamd ederek tesbih et</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219034500 +0000" stop="20261219040000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Esma-i Hüsna</title>
+    <desc lang="tr">Esma-i Hüsna programı Allah'ın güzel isimlerini ekrana taşıyor. Allah'ın güzel isimlerinin anlamlarını ve derinliğini sizlerle paylaşıyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Mukabele</title>
+    <desc lang="tr">Kur'an-ı Kerim'den her gün bir cüzün okunduğu programda, her ay Kur'an-ı Kerim'in tamamı hatmediliyor. Mukabele, izleyicilere Kur'an-ı Kerim'i okumayı ve anlamayı öğretiyor.</desc>
+    <category lang="tr">Dini</category>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219054500 +0000" channel="DiyanetTV.tr">
+    <title lang="tr">Nağmeden Gönüle</title>
+    <desc lang="tr">Gönüllere nakşeden en güzel ilahi ve ezgiler, ruhumuzu coşturan marşlar ve türküler, Ömer Faruk Güney’in şefliğinde ekranlara geliyor.</desc>
     <category lang="tr">Dini</category>
   </programme>
   <channel id="DMAX.tr">
@@ -7982,89 +7553,6 @@
   </programme>
   <programme start="20261219235000 +0300" stop="20261220020500 +0300" channel="DMAX.tr">
     <title lang="tr">300 Spartalı</title>
-  </programme>
-  <channel id="DreamTurk.tr">
-    <display-name>DREAM TÜRK</display-name>
-  </channel>
-  <programme start="20261218220000 +0000" stop="20261219040000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219090000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219091500 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream 10</title>
-    <desc lang="tr">Dream 10, listelerde öne çıkan ve dinleyicilerin favorisi olan en popüler 10 şarkıyı geri sayım formatında ekrana taşıyor. Güncel hitler, güçlü klipler ve müzik dünyasından öne çıkan notlar eşliğinde izleyiciye tempolu ve keyifli bir izleme deneyimi sunan program, müziğin nabzını tutuyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219091500 +0000" stop="20261219100000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Yepyeni</title>
-    <desc lang="tr">Yepyeni, Türk müzik dünyasına taze bir soluk getiren en yeni şarkıları ve klipleri müzikseverlerle buluşturuyor. Güncel çıkışlar ve yeni sesler programda bir araya geliyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Stil-Hits</title>
-    <desc lang="tr">Popüler müziğin sevilen şarkıları ve dikkat çeken video klipleri müzikseverlerle buluşuyor. Farklı tarzları ve enerjik ritimleri bir araya getiren seçki, günün müzik keyfine eşlik ediyor. Akılda kalan melodiler ve renkli görüntülerle müziğin ritmi ekranlara taşınıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Top 20</title>
-    <desc lang="tr">Dream TV Top 20, haftanın en çok dinlenen ve en çok konuşulan şarkılarını geri sayım formatında izleyiciyle buluşturur. Pop, rock ve alternatif müzikten öne çıkan klipler, trend listeleri ve müzik dünyasından kısa notlar eşliğinde ekrana gelir. Program, müzik tutkunlarına güncel, tempolu ve keyifli bir izleme deneyimi sunar.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219123000 +0000" stop="20261219140000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Yepyeni</title>
-    <desc lang="tr">Yepyeni, Türk müzik dünyasına taze bir soluk getiren en yeni şarkıları ve klipleri müzikseverlerle buluşturuyor. Güncel çıkışlar ve yeni sesler programda bir araya geliyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Klip Sizden</title>
-    <desc lang="tr">Klip Sizden, müzikseverlerin favori şarkı ve kliplerini belirlediği, izleyici katılımına dayalı keyifli bir program sunuyor. Sevilen sanatçılar ve hit parçalar, izleyicilerin tercihleriyle ekrana geliyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219153000 +0000" stop="20261219160000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219163000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream 10</title>
-    <desc lang="tr">Dream 10, listelerde öne çıkan ve dinleyicilerin favorisi olan en popüler 10 şarkıyı geri sayım formatında ekrana taşıyor. Güncel hitler, güçlü klipler ve müzik dünyasından öne çıkan notlar eşliğinde izleyiciye tempolu ve keyifli bir izleme deneyimi sunan program, müziğin nabzını tutuyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219163000 +0000" stop="20261219180000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Konu Buraya Nasıl Geldi</title>
-    <desc lang="tr">Konu Buraya Nasıl Geldi, ünlü konukları ağırlayan eğlenceli bir sohbet programı. Gündelik yaşamdan kariyere, kişisel hikâyelerden mizahi anlara uzanan sohbetlerde konu bazen beklenmedik yerlere gidiyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261220040000 +0000" channel="DreamTurk.tr">
-    <title lang="tr">Dream Türk En İyiler</title>
-    <desc lang="tr">Dream Türk En İyiler, listelerde zirveye çıkan, dönemine damga vuran ve dinleyicilerin favorisi olan şarkıları bir araya getiriyor. Türkçe popun en güçlü isimleri ve unutulmaz hit parçalar, klipleriyle ekrana gelirken, müzikseverlere nostalji ve güncel ritmi bir arada sunan keyifli bir müzik deneyimi yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
   </programme>
   <channel id="Ekoturk.tr">
     <display-name>EKOTÜRK</display-name>
@@ -8927,16 +8415,44 @@
   <programme start="20261219224500 +0300" stop="20261220001500 +0300" channel="FX.tr">
     <title lang="tr">Agatha Christie'nin Marple'ı</title>
   </programme>
-  <channel id="GZT.tr">
-    <display-name>GZT TV</display-name>
-  </channel>
-  <programme start="20261219205500 +0000" stop="20261220205900 +0000" channel="GZT.tr">
-    <title lang="tr">Sweet Village</title>
-    <category lang="tr">Yaşam</category>
-  </programme>
   <channel id="HaberGlobal.tr">
     <display-name>HABER GLOBAL</display-name>
   </channel>
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="HaberGlobal.tr">
+    <title lang="tr">Kahvaltı Haberleri</title>
+    <desc lang="tr">Kahvaltı Haberleri, izleyicilere güne hızlı, net ve bilinçli bir başlangıç sunan sabah haber programıdır. Günün öne çıkan gelişmeleri, ekonomi, toplum ve dünyadan başlıklar sade bir dille aktarılır. Hava durumu, trafik ve yaşamdan pratik bilgilerle zenginleşen program, izleyicinin güne hazırlıklı başlamasını amaçlar.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219081000 +0000" channel="HaberGlobal.tr">
+    <title lang="tr">Haber Bülteni</title>
+    <desc lang="tr">Türkiye ve dünya gündemindeki gelişmeleri detaylı şekilde izleyiciye sunuyor. Son dakika haberleri, siyasi ve ekonomik gelişmeler ile toplumsal olaylar anlık olarak ekrana taşınıyor. Uzman yorumları ve analizlerle izleyici, güncel olayları hızlı ve güvenilir şekilde takip edebiliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219081000 +0000" stop="20261219090000 +0000" channel="HaberGlobal.tr">
+    <title lang="tr">Poster</title>
+    <desc lang="tr">Narmin Balayeva'nın sunumuyla ekrana gelen Poster, sinema dünyasındaki en güncel gelişmeleri izleyiciyle buluşturuyor. Vizyona giren yeni filmler, unutulmaz klasikler, yönetmen portreleri ve oyuncu hikâyeleri programda ele alınıyor. Film incelemeleri ve özel dosyalarla zenginleşen içerik, sinemaya farklı bir bakış sunuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219120000 +0000" channel="HaberGlobal.tr">
+    <title lang="tr">Haber Bülteni</title>
+    <desc lang="tr">Haber Global ekranlarında yayınlanan Haber Bülteni, günün en önemli gelişmelerini hızlı, doğru ve tarafsız bir yaklaşımla izleyiciye aktarır. Siyaset, ekonomi, toplum ve dünyadan sıcak haberler; canlı bağlantılar, özel dosyalar ve uzman yorumlarıyla ele alınır.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219150000 +0000" channel="HaberGlobal.tr">
+    <title lang="tr">Haber Bülteni</title>
+    <desc lang="tr">Haber Global ekranlarında yayınlanan Haber Bülteni, günün en önemli gelişmelerini hızlı, doğru ve tarafsız bir yaklaşımla izleyiciye aktarır. Siyaset, ekonomi, toplum ve dünyadan sıcak haberler; canlı bağlantılar, özel dosyalar ve uzman yorumlarıyla ele alınır.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="HaberGlobal.tr">
+    <title lang="tr">Hafta Sonu Ana Haber</title>
+    <desc lang="tr">Hafta Sonu Ana Haber, haftanın en önemli olaylarını derinlikli dosyalar ve özel analizlerle izleyiciye sunar. Siyaset, ekonomi, toplum ve dünyadan başlıklar; canlı bağlantılar ve uzman yorumlarıyla ele alınır. Program, izleyicinin gündemi doğru bağlamda kavramasını ve gelişmeleri takip etmesini amaçlar.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219210000 +0000" channel="HaberGlobal.tr">
+    <title lang="tr">Müzakere</title>
+    <desc lang="tr">Müzakere, Türkiye'nin ve dünyanın gündemini belirleyen gelişmeleri çok yönlü bir bakış açısıyla ele alan analiz programıdır. Ankara kulislerinde konuşulanlar, karar alıcıların görüşleri ve karşıt fikirler uzman isimler eşliğinde tartışılır. Program, izleyiciye olayların arka planını ve olası etkilerini net biçimde sunmayı amaçlar.</desc>
+    <category lang="tr">Politika</category>
+  </programme>
   <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="HaberGlobal.tr">
     <title lang="tr">Sıra Dışı Gündem</title>
     <desc lang="tr">Dilara Sayan'ın sunduğu Sıra Dışı Gündem, dünyanın geleceğine dair çarpıcı varsayımları, insanın varoluşunu, evrenin dilini ve bilinmeyenleri mercek altına alır. Kehanetler, mistik olaylar, inancın gücü ve kutsal metinler gibi başlıklar uzman konuklarla ele alınır. Program, izleyiciye alışılmışın dışında bir düşünce yolculuğu sunar.</desc>
@@ -9112,18 +8628,58 @@
   <programme start="20261219230000 +0300" stop="20261220003000 +0300" channel="HaberturkTV.tr">
     <title lang="tr">Haber Bülteni</title>
   </programme>
-  <channel id="HTSporTV.tr">
-    <display-name>HT SPOR</display-name>
+  <channel id="HalkTV.tr">
+    <display-name>HALK TV</display-name>
   </channel>
-  <programme start="20261219220000 +0000" stop="20261219235500 +0000" channel="HTSporTV.tr">
-    <title lang="tr">Dakika 90</title>
-    <desc lang="tr">Süper Lig'in nabzı HT Spor'da tutuluyor. Hamza Hamzaoğlu, Gürcan Bilgiç, Yalçın Ayhan, Mehmet Yılmaz 4 büyüklerin maçlarının öncesinde teknik direktörlerin planlarını masaya yatırıyor.</desc>
-    <category lang="tr">Spor</category>
+  <programme start="20261218030000 +0000" stop="20261218060000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
   </programme>
-  <programme start="20261219235500 +0000" stop="20261220000000 +0000" channel="HTSporTV.tr">
-    <title lang="tr">Hava Durumu</title>
-    <desc lang="tr">Günün hava durumu bilgisi ekranlara getiriliyor.</desc>
-    <category lang="tr">Hava Durumu</category>
+  <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218090000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218120000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218150000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218180000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218210000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261219000000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219030000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219060000 +0000" channel="HalkTV.tr">
+    <title lang="tr">Halk Tv</title>
+    <desc lang="tr">Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
   </programme>
   <channel id="Kanal7.tr">
     <display-name>KANAL 7 HD</display-name>
@@ -9245,102 +8801,109 @@
   <programme start="20261219233000 +0300" stop="20261220003000 +0300" channel="Kanal7.tr">
     <title lang="tr">Durmuşun Rotası</title>
   </programme>
-  <channel id="Kanal23.tr">
-    <display-name>KANAL 23</display-name>
-  </channel>
-  <programme start="20261218210000 +0000" stop="20261219050000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Gece Görüşü</title>
-    <desc lang="tr">Günün öne çıkan gelişmeleri, gündemde yer alan önemli başlıklar ve merak edilen konular farklı bakış açılarıyla değerlendiriliyor. Gün boyunca yaşanan gelişmelerin öne çıkan detayları, dikkat çeken yorumlar ve gündemin çeşitli başlıkları, akıcı ve anlaşılır bir sohbet eşliğinde izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Bir Ömür Böyle Geçti</title>
-    <desc lang="tr">Bir Ömür Böyle Geçti, sıradan insanların hayat hikâyelerini, anılarını ve deneyimlerini ekranlara taşıyan dokunaklı bir belgeseldir. Her bölümde izleyiciler, farklı yaşam öyküleri aracılığıyla toplumsal ve kişisel değişimlere tanıklık ederken, insan ruhunun dayanıklılığı ve yaşamın değerleri üzerine düşündürülür.</desc>
-    <category lang="tr">Belgesel</category>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Ana Haber</title>
-    <desc lang="tr">Gündemin öne çıkan gelişmeleri, dikkat çeken olaylar ve merak edilen konular, kapsamlı içeriklerle ele alınıyor. Güncel başlıklar, özel dosyalar ve gündem yaratan gelişmeler, sade ve akıcı bir anlatımla izleyiciyle buluşuyor. Gündemi yakından takip etmek isteyenler için dopdolu bir içerik sunuluyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Belgesel Kuşağı</title>
-    <desc lang="tr">Dünyanın gizemlerini ve insanlığın ortak mirasını keşfe çıkmaya hazır olun! Doğa, tarih, kültür ve bilim dünyasından en özel kesitleri sunan kuşak, ilham verici insan hikayeleriyle izleyicileri her bölümde bambaşka bir dünyaya götürüyor.</desc>
-    <category lang="tr">Diğer</category>
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Belgesel Kuşağı</title>
-    <desc lang="tr">Dünyanın gizemlerini ve insanlığın ortak mirasını keşfe çıkmaya hazır olun! Doğa, tarih, kültür ve bilim dünyasından en özel kesitleri sunan kuşak, ilham verici insan hikayeleriyle izleyicileri her bölümde bambaşka bir dünyaya götürüyor.</desc>
-    <category lang="tr">Diğer</category>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Haberler</title>
-    <desc lang="tr">Türkiye ve dünyadan günün öne çıkan gelişmeleri, sıcak haberler ve gündemde yer alan önemli başlıklar izleyiciyle buluşuyor. Ekonomi, siyaset, yaşam, spor ve toplumdan gelişmeler; güncel bilgiler ve dikkat çeken ayrıntılar eşliğinde, hızlı ve anlaşılır bir sunumla aktarılıyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Müzik Kuşağı</title>
-    <desc lang="tr">Müziğin farklı türlerinden seçilen sevilen eserler, birbirinden renkli klipler eşliğinde izleyiciyle buluşuyor. Günün her anına eşlik edecek hareketli ve duygusal şarkılarla zenginleşen müzik seçkisi, farklı dönemlerden ve tarzlardan unutulmaz parçaları bir araya getirerek keyifli dakikalar yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Müzik Kuşağı</title>
-    <desc lang="tr">Müziğin farklı türlerinden seçilen sevilen eserler, birbirinden renkli klipler eşliğinde izleyiciyle buluşuyor. Günün her anına eşlik edecek hareketli ve duygusal şarkılarla zenginleşen müzik seçkisi, farklı dönemlerden ve tarzlardan unutulmaz parçaları bir araya getirerek keyifli dakikalar yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Haberler</title>
-    <desc lang="tr">Türkiye ve dünyadan günün öne çıkan gelişmeleri, sıcak haberler ve gündemde yer alan önemli başlıklar izleyiciyle buluşuyor. Ekonomi, siyaset, yaşam, spor ve toplumdan gelişmeler; güncel bilgiler ve dikkat çeken ayrıntılar eşliğinde, hızlı ve anlaşılır bir sunumla aktarılıyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Belgesel Kuşağı</title>
-    <desc lang="tr">Dünyanın gizemlerini ve insanlığın ortak mirasını keşfe çıkmaya hazır olun! Doğa, tarih, kültür ve bilim dünyasından en özel kesitleri sunan kuşak, ilham verici insan hikayeleriyle izleyicileri her bölümde bambaşka bir dünyaya götürüyor.</desc>
-    <category lang="tr">Diğer</category>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Müzik Kuşağı</title>
-    <desc lang="tr">Müziğin farklı türlerinden seçilen sevilen eserler, birbirinden renkli klipler eşliğinde izleyiciyle buluşuyor. Günün her anına eşlik edecek hareketli ve duygusal şarkılarla zenginleşen müzik seçkisi, farklı dönemlerden ve tarzlardan unutulmaz parçaları bir araya getirerek keyifli dakikalar yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Müzik Kuşağı</title>
-    <desc lang="tr">Müziğin farklı türlerinden seçilen sevilen eserler, birbirinden renkli klipler eşliğinde izleyiciyle buluşuyor. Günün her anına eşlik edecek hareketli ve duygusal şarkılarla zenginleşen müzik seçkisi, farklı dönemlerden ve tarzlardan unutulmaz parçaları bir araya getirerek keyifli dakikalar yaşatıyor.</desc>
-    <category lang="tr">Eğlence</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Kitap Konuşmaları</title>
-    <desc lang="tr">Edebiyat dünyasından yazarlar ve farklı konuklarla kitaplar üzerine samimi ve keyifli sohbetler gerçekleştiriliyor. Eserlerin ortaya çıkış hikâyeleri, yazarların ilham kaynakları ve edebiyatın gündemi ele alınırken, kitapların dünyasına farklı pencereler açılıyor.</desc>
-    <category lang="tr">Tartışma</category>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Ana Haber</title>
-    <desc lang="tr">Türkiye ve dünyadan günün önemli gelişmeleri, son dakika haberleri ve gündemin öne çıkan başlıkları ekrana geliyor. Siyaset, ekonomi, toplum, spor ve yaşamdan gelişmeler; güncel bilgiler, dikkat çeken ayrıntılar ve özel haberlerle birlikte, hızlı ve anlaşılır bir anlatımla izleyiciye aktarılıyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Paragraf</title>
-    <desc lang="tr">Gündemde öne çıkan gelişmeler, toplumsal meseleler ve güncel konular farklı perspektiflerle ele alınıyor. Bilgi, yorum ve analizlerin bir araya geldiği içerikte, merak edilen başlıkların arka planına odaklanılırken, izleyiciye kapsamlı ve anlaşılır bir bakış sunuluyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Belgesel Kuşağı</title>
-    <desc lang="tr">Dünyanın gizemlerini ve insanlığın ortak mirasını keşfe çıkmaya hazır olun! Doğa, tarih, kültür ve bilim dünyasından en özel kesitleri sunan kuşak, ilham verici insan hikayeleriyle izleyicileri her bölümde bambaşka bir dünyaya götürüyor.</desc>
-    <category lang="tr">Diğer</category>
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Bizim Memleket</title>
-    <desc lang="tr">Anadolu'nun farklı bölgelerinden insan hikâyeleri, kültürel değerler, gelenekler ve günlük yaşamdan renkli kesitler ekrana taşınıyor. Yerel lezzetlerden el sanatlarına, doğal güzelliklerden yaşam kültürüne uzanan içeriklerle Türkiye'nin farklı yüzleri samimi bir anlatımla keşfediliyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261220050000 +0000" channel="Kanal23.tr">
-    <title lang="tr">Ana Haber</title>
-    <desc lang="tr">Gündemin öne çıkan gelişmeleri, dikkat çeken olaylar ve merak edilen konular, kapsamlı içeriklerle ele alınıyor. Güncel başlıklar, özel dosyalar ve gündem yaratan gelişmeler, sade ve akıcı bir anlatımla izleyiciyle buluşuyor. Gündemi yakından takip etmek isteyenler için dopdolu bir içerik sunuluyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
   <channel id="Kanal33.tr">
     <display-name>KANAL 33</display-name>
   </channel>
+  <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Kanal 33'ün "Haber" bülteni, Mersin'den Türkiye'ye ve dünyaya uzanan en güncel gelişmeleri izleyiciyle buluşturuyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Gün Bugün</title>
+    <desc lang="tr">Kanal 33'ün haber ve analiz programı "Gün Bugün", Mersin başta olmak üzere Türkiye ve dünyadan öne çıkan gelişmeleri izleyiciyle buluşturuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218063000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Gün Bugün</title>
+    <desc lang="tr">Kanal 33'ün haber ve analiz programı "Gün Bugün", Mersin başta olmak üzere Türkiye ve dünyadan öne çıkan gelişmeleri izleyiciyle buluşturuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218063000 +0000" stop="20261218073000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Gün Bugün</title>
+    <desc lang="tr">Kanal 33'ün haber ve analiz programı "Gün Bugün", Mersin başta olmak üzere Türkiye ve dünyadan öne çıkan gelişmeleri izleyiciyle buluşturuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218083000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Sağlık Köşesi</title>
+    <desc lang="tr">Kanal 33'ün izleyicilerine rehberlik eden programı "Sağlık Köşesi", sağlıklı yaşamın inceliklerini ve güncel tıbbi gelişmeleri ele alıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218083000 +0000" stop="20261218090000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Tekrar</title>
+    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Tekrar</title>
+    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218101500 +0000" channel="Kanal33.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Kanal 33'ün "Haber" bülteni, Mersin'den Türkiye'ye ve dünyaya uzanan en güncel gelişmeleri izleyiciyle buluşturuyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261218101500 +0000" stop="20261218110000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Tekrar</title>
+    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Gündem</title>
+    <desc lang="tr">Kanal 33'ün "Gündem" programı, Mersin'den Türkiye'ye uzanan geniş bir çerçevede günün en önemli gelişmelerini derinlemesine ele alıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Haber</title>
+    <desc lang="tr">Kanal 33'ün "Haber" bülteni, Mersin'den Türkiye'ye ve dünyaya uzanan en güncel gelişmeleri izleyiciyle buluşturuyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Belgesel</title>
+    <desc lang="tr">Gerçek olayları ve ilham veren hikâyeleri merkeze alan bu belgesel, doğadan insana, tarihten bilime uzanan konuları sade ve etkileyici bir anlatımla ele alır. Uzman görüşleri ve çarpıcı görsellerle izleyici, dünyayı farklı açılardan tanıma ve derinlemesine keşfetme fırsatı bulur.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218144500 +0000" channel="Kanal33.tr">
+    <title lang="tr">Haber Saati</title>
+    <desc lang="tr">Türkiye'nin dört bir yanından ve dünyadan sıcak gelişmeler; siyaset, ekonomi, spor, kültür-sanat ve toplumsal olaylar başlıkları altında ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261218144500 +0000" stop="20261218150000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Siyasetin Nabzı</title>
+    <desc lang="tr">"Siyasetin Nabzı", yerel ve ulusal ölçekte öne çıkan siyasi gelişmeleri detaylı bir şekilde ele alıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="Kanal33.tr">
+    <title lang="tr">İftar Saati</title>
+    <desc lang="tr">Ramazan ayına özel program "İftar Saati", izleyicilere iftar öncesi huzurlu ve keyifli bir zaman dilimi sunuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Ana Haber</title>
+    <desc lang="tr">"Ana Haber", günün tüm önemli gelişmelerini tarafsız ve güvenilir habercilik anlayışıyla izleyicilere sunuyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Tekrar</title>
+    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Haber Saati</title>
+    <desc lang="tr">Türkiye'nin dört bir yanından ve dünyadan sıcak gelişmeler; siyaset, ekonomi, spor, kültür-sanat ve toplumsal olaylar başlıkları altında ekrana taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Tekrar</title>
+    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218203000 +0000" channel="Kanal33.tr">
+    <title lang="tr">Tekrar</title>
+    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
   <programme start="20261218203000 +0000" stop="20261219043000 +0000" channel="Kanal33.tr">
     <title lang="tr">Haber Saati</title>
     <desc lang="tr">Türkiye'nin dört bir yanından ve dünyadan sıcak gelişmeler; siyaset, ekonomi, spor, kültür-sanat ve toplumsal olaylar başlıkları altında ekrana taşınıyor.</desc>
@@ -9349,106 +8912,6 @@
   <programme start="20261219043000 +0000" stop="20261219053000 +0000" channel="Kanal33.tr">
     <title lang="tr">Haber</title>
     <desc lang="tr">Kanal 33'ün "Haber" bülteni, Mersin'den Türkiye'ye ve dünyaya uzanan en güncel gelişmeleri izleyiciyle buluşturuyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219063000 +0000" stop="20261219073000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219073000 +0000" stop="20261219083000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219101500 +0000" channel="Kanal33.tr">
-    <title lang="tr">Haber</title>
-    <desc lang="tr">Kanal 33'ün "Haber" bülteni, Mersin'den Türkiye'ye ve dünyaya uzanan en güncel gelişmeleri izleyiciyle buluşturuyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219101500 +0000" stop="20261219110000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Gündem</title>
-    <desc lang="tr">Kanal 33'ün "Gündem" programı, Mersin'den Türkiye'ye uzanan geniş bir çerçevede günün en önemli gelişmelerini derinlemesine ele alıyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Haber</title>
-    <desc lang="tr">Kanal 33'ün "Haber" bülteni, Mersin'den Türkiye'ye ve dünyaya uzanan en güncel gelişmeleri izleyiciyle buluşturuyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Belgesel</title>
-    <desc lang="tr">Gerçek olayları ve ilham veren hikâyeleri merkeze alan bu belgesel, doğadan insana, tarihten bilime uzanan konuları sade ve etkileyici bir anlatımla ele alır. Uzman görüşleri ve çarpıcı görsellerle izleyici, dünyayı farklı açılardan tanıma ve derinlemesine keşfetme fırsatı bulur.</desc>
-    <category lang="tr">Belgesel</category>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219144500 +0000" channel="Kanal33.tr">
-    <title lang="tr">Haber Saati</title>
-    <desc lang="tr">Türkiye'nin dört bir yanından ve dünyadan sıcak gelişmeler; siyaset, ekonomi, spor, kültür-sanat ve toplumsal olaylar başlıkları altında ekrana taşınıyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219144500 +0000" stop="20261219150000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="Kanal33.tr">
-    <title lang="tr">İftar Saati</title>
-    <desc lang="tr">Ramazan ayına özel program "İftar Saati", izleyicilere iftar öncesi huzurlu ve keyifli bir zaman dilimi sunuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Ana Haber</title>
-    <desc lang="tr">"Ana Haber", günün tüm önemli gelişmelerini tarafsız ve güvenilir habercilik anlayışıyla izleyicilere sunuyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Haber Saati</title>
-    <desc lang="tr">Türkiye'nin dört bir yanından ve dünyadan sıcak gelişmeler; siyaset, ekonomi, spor, kültür-sanat ve toplumsal olaylar başlıkları altında ekrana taşınıyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Tekrar</title>
-    <desc lang="tr">Kanal 33'ün "Tekrar" kuşağı, gün içerisinde yayınlanan programları kaçıran izleyiciler için yeniden ekrana taşıyor. Haber bültenlerinden söyleşi programlarına, kültür-sanat içeriklerinden tartışma ve analizlere kadar birçok yayın, tekrar kuşağında izleyiciyle buluşuyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219203000 +0000" stop="20261220043000 +0000" channel="Kanal33.tr">
-    <title lang="tr">Haber Saati</title>
-    <desc lang="tr">Türkiye'nin dört bir yanından ve dünyadan sıcak gelişmeler; siyaset, ekonomi, spor, kültür-sanat ve toplumsal olaylar başlıkları altında ekrana taşınıyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
   <channel id="KanalD.tr">
@@ -9547,76 +9010,6 @@
   <channel id="KanalV.tr">
     <display-name>KANAL V</display-name>
   </channel>
-  <programme start="20261218220000 +0000" stop="20261218223000 +0000" channel="KanalV.tr">
-    <title lang="tr">Western Film Kuşağı</title>
-    <desc lang="tr">Western Film Kuşağı, sınır kasabalarının sert atmosferinde geçen unutulmaz hikâyeleri bir araya getiriyor. İyi ile kötünün keskin çizgilerle ayrıldığı bu dünyada, yalnız kovboylar, acımasız kanun kaçakları ve onur mücadelesi veren kahramanlar sahne alıyor. Her film, özgürlük, adalet ve intikam temalarıyla izleyiciyi zamansız bir yolculuğa çıkarıyor.</desc>
-    <category lang="tr">Film</category>
-  </programme>
-  <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="KanalV.tr">
-    <title lang="tr">Western Film Kuşağı</title>
-    <desc lang="tr">Western Film Kuşağı, sınır kasabalarının sert atmosferinde geçen unutulmaz hikâyeleri bir araya getiriyor. İyi ile kötünün keskin çizgilerle ayrıldığı bu dünyada, yalnız kovboylar, acımasız kanun kaçakları ve onur mücadelesi veren kahramanlar sahne alıyor. Her film, özgürlük, adalet ve intikam temalarıyla izleyiciyi zamansız bir yolculuğa çıkarıyor.</desc>
-    <category lang="tr">Film</category>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="KanalV.tr">
-    <title lang="tr">Western Film Kuşağı</title>
-    <desc lang="tr">Western Film Kuşağı, sınır kasabalarının sert atmosferinde geçen unutulmaz hikâyeleri bir araya getiriyor. İyi ile kötünün keskin çizgilerle ayrıldığı bu dünyada, yalnız kovboylar, acımasız kanun kaçakları ve onur mücadelesi veren kahramanlar sahne alıyor. Her film, özgürlük, adalet ve intikam temalarıyla izleyiciyi zamansız bir yolculuğa çıkarıyor.</desc>
-    <category lang="tr">Film</category>
-  </programme>
-  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="KanalV.tr">
-    <title lang="tr">Ara Haber</title>
-    <desc lang="tr">Ara Haber, sabah saatlerinden itibaren yaşanan en önemli gelişmeleri hızlı ve tarafsız bir şekilde ekrana taşır. Türkiye ve dünyadan siyaset, ekonomi, sağlık, kültür-sanat, spor ve toplumsal olaylar özenle derlenir. Canlı bağlantılar ve son dakika bilgileriyle zenginleşen bülten, gündemi yakından takip etmek isteyenler için güvenilir bir durak olur.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="KanalV.tr">
-    <title lang="tr">Anlaşabilirsiniz</title>
-    <desc lang="tr">Anlaşabilirsiniz, birbirinden tamamen farklı hayatlara sahip karakterlerin yollarının kesişmesini konu alıyor. Başlangıçta çatışmalar ve önyargılar ön plandayken, zamanla kurulan diyaloglar ve empati ilişkileri değiştirir. Film, iletişimin gücünü ve ortak bir zeminde buluşmanın mümkün olduğunu samimi bir anlatımla ele alıyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="KanalV.tr">
-    <title lang="tr">Anlaşabilirsiniz</title>
-    <desc lang="tr">Anlaşabilirsiniz, birbirinden tamamen farklı hayatlara sahip karakterlerin yollarının kesişmesini konu alıyor. Başlangıçta çatışmalar ve önyargılar ön plandayken, zamanla kurulan diyaloglar ve empati ilişkileri değiştirir. Film, iletişimin gücünü ve ortak bir zeminde buluşmanın mümkün olduğunu samimi bir anlatımla ele alıyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="KanalV.tr">
-    <title lang="tr">Gözden Kaçmasın</title>
-    <desc lang="tr">Gözden Kaçmasın, günün ve haftanın öne çıkan haber başlıklarını mercek altına alıyor. Kamuoyunda geniş yankı uyandıran gelişmeler, uzman yorumları ve dikkat çeken ayrıntılar programda değerlendiriliyor. İzleyici, gündemi farklı açılardan analiz etme ve gözden kaçan noktaları keşfetme fırsatı buluyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="KanalV.tr">
-    <title lang="tr">Ara Haber</title>
-    <desc lang="tr">Ara Haber, sabah saatlerinden itibaren yaşanan en önemli gelişmeleri hızlı ve tarafsız bir şekilde ekrana taşır. Türkiye ve dünyadan siyaset, ekonomi, sağlık, kültür-sanat, spor ve toplumsal olaylar özenle derlenir. Canlı bağlantılar ve son dakika bilgileriyle zenginleşen bülten, gündemi yakından takip etmek isteyenler için güvenilir bir durak olur.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="KanalV.tr">
-    <title lang="tr">Önce Sağlık</title>
-    <desc lang="tr">Önce Sağlık, uzman doktorlar ve alanında yetkin konuklarla izleyiciyi bilinçli yaşamın kapılarına davet eder. Hastalıklardan korunma, beslenme, hareket, ruh sağlığı ve doğru alışkanlıklar gibi başlıklar ele alınır. Karmaşık bilgiler sade bir dille aktarılır, günlük hayatta uygulanabilir öneriler sunulur.</desc>
-    <category lang="tr">Diğer</category>
-  </programme>
-  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="KanalV.tr">
-    <title lang="tr">Önce Sağlık</title>
-    <desc lang="tr">Önce Sağlık, uzman doktorlar ve alanında yetkin konuklarla izleyiciyi bilinçli yaşamın kapılarına davet eder. Hastalıklardan korunma, beslenme, hareket, ruh sağlığı ve doğru alışkanlıklar gibi başlıklar ele alınır. Karmaşık bilgiler sade bir dille aktarılır, günlük hayatta uygulanabilir öneriler sunulur.</desc>
-    <category lang="tr">Diğer</category>
-  </programme>
-  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="KanalV.tr">
-    <title lang="tr">Ara Haber</title>
-    <desc lang="tr">Ara Haber, sabah saatlerinden itibaren yaşanan en önemli gelişmeleri hızlı ve tarafsız bir şekilde ekrana taşır. Türkiye ve dünyadan siyaset, ekonomi, sağlık, kültür-sanat, spor ve toplumsal olaylar özenle derlenir. Canlı bağlantılar ve son dakika bilgileriyle zenginleşen bülten, gündemi yakından takip etmek isteyenler için güvenilir bir durak olur.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="KanalV.tr">
-    <title lang="tr">Hayat Motorcuya Güzel</title>
-    <desc lang="tr">Motosiklet tutkunlarının yaşam tarzı, iki tekerlek üzerindeki özgürlük duygusu ve motosiklet kültürünün farklı yönleri ele alınıyor. Motosikletlere duyulan tutku, yol deneyimleri ve bu dünyayı özel kılan unsurlar üzerinden motor severlerin ilgi alanlarına odaklanılıyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="KanalV.tr">
-    <title lang="tr">Hayat Motorcuya Güzel</title>
-    <desc lang="tr">Motosiklet tutkunlarının yaşam tarzı, iki tekerlek üzerindeki özgürlük duygusu ve motosiklet kültürünün farklı yönleri ele alınıyor. Motosikletlere duyulan tutku, yol deneyimleri ve bu dünyayı özel kılan unsurlar üzerinden motor severlerin ilgi alanlarına odaklanılıyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="KanalV.tr">
-    <title lang="tr">Sinema</title>
-    <desc lang="tr">Sinema kuşağı, film tutkunlarını Türk ve dünya sinemasından özenle seçilmiş yapımlarla buluşturuyor. Dramdan komediye, aksiyondan romantik filmlere kadar geniş bir yelpazede sunulan içerikler, izleyicilere hem eğlenceli hem de unutulmaz bir sinema deneyimi yaşatıyor.</desc>
-    <category lang="tr">Film</category>
-  </programme>
   <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="KanalV.tr">
     <title lang="tr">Sinema</title>
     <desc lang="tr">Sinema kuşağı, film tutkunlarını Türk ve dünya sinemasından özenle seçilmiş yapımlarla buluşturuyor. Dramdan komediye, aksiyondan romantik filmlere kadar geniş bir yelpazede sunulan içerikler, izleyicilere hem eğlenceli hem de unutulmaz bir sinema deneyimi yaşatıyor.</desc>
@@ -9787,19 +9180,24 @@
     <desc lang="tr">Western Film Kuşağı, sınır kasabalarının sert atmosferinde geçen unutulmaz hikâyeleri bir araya getiriyor. İyi ile kötünün keskin çizgilerle ayrıldığı bu dünyada, yalnız kovboylar, acımasız kanun kaçakları ve onur mücadelesi veren kahramanlar sahne alıyor. Her film, özgürlük, adalet ve intikam temalarıyla izleyiciyi zamansız bir yolculuğa çıkarıyor.</desc>
     <category lang="tr">Film</category>
   </programme>
+  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="KanalV.tr">
+    <title lang="tr">Western Film Kuşağı</title>
+    <desc lang="tr">Western Film Kuşağı, sınır kasabalarının sert atmosferinde geçen unutulmaz hikâyeleri bir araya getiriyor. İyi ile kötünün keskin çizgilerle ayrıldığı bu dünyada, yalnız kovboylar, acımasız kanun kaçakları ve onur mücadelesi veren kahramanlar sahne alıyor. Her film, özgürlük, adalet ve intikam temalarıyla izleyiciyi zamansız bir yolculuğa çıkarıyor.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="KanalV.tr">
+    <title lang="tr">Western Film Kuşağı</title>
+    <desc lang="tr">Western Film Kuşağı, sınır kasabalarının sert atmosferinde geçen unutulmaz hikâyeleri bir araya getiriyor. İyi ile kötünün keskin çizgilerle ayrıldığı bu dünyada, yalnız kovboylar, acımasız kanun kaçakları ve onur mücadelesi veren kahramanlar sahne alıyor. Her film, özgürlük, adalet ve intikam temalarıyla izleyiciyi zamansız bir yolculuğa çıkarıyor.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="KanalV.tr">
+    <title lang="tr">Ara Haber</title>
+    <desc lang="tr">Ara Haber, sabah saatlerinden itibaren yaşanan en önemli gelişmeleri hızlı ve tarafsız bir şekilde ekrana taşır. Türkiye ve dünyadan siyaset, ekonomi, sağlık, kültür-sanat, spor ve toplumsal olaylar özenle derlenir. Canlı bağlantılar ve son dakika bilgileriyle zenginleşen bülten, gündemi yakından takip etmek isteyenler için güvenilir bir durak olur.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
   <channel id="MeltemTV.tr">
     <display-name>MELTEM TV</display-name>
   </channel>
-  <programme start="20261218205500 +0000" stop="20261219035500 +0000" channel="MeltemTV.tr">
-    <title lang="tr">Ana Haber</title>
-    <desc lang="tr">Türkiye ve dünyadan en kritik gelişmeler, politika, ekonomi ve toplumsal olaylar Ana Haber programında detaylı bir şekilde aktarılıyor. Canlı bağlantılar ve uzman yorumlarıyla haberler, izleyiciye güvenilir ve net bir biçimde sunulurken günün öne çıkan başlıkları bütüncül bir bakışla özetleniyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20261219035500 +0000" stop="20261219045500 +0000" channel="MeltemTV.tr">
-    <title lang="tr">Haber Turu</title>
-    <desc lang="tr">Türkiye ve dünya gündemindeki dikkat çeken gelişmeler Haber Turu ile kapsamlı şekilde ele alınıyor. Siyaset, ekonomi ve toplumsal olaylara dair başlıklar sade ve anlaşılır bir anlatımla aktarılırken, izleyici günün özetine hızlı ve net biçimde ulaşma imkânı buluyor.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
   <programme start="20261219045500 +0000" stop="20261219055500 +0000" channel="MeltemTV.tr">
     <title lang="tr">Çizgi Film</title>
     <desc lang="tr">Minik izleyiciler için hazırlanan Çizgi Film kuşağı, eğlenceli ve öğretici içerikleriyle çocuklara keyifli anlar yaşatır. Sevimli karakterlerin maceraları; dostluk, paylaşma ve dayanışma gibi değerleri eğlenceli hikâyelerle aktarır.</desc>
@@ -10728,177 +10126,259 @@
     <title lang="tr">Buddybot</title>
   </programme>
   <channel id="NationalGeographicWild.tr">
-    <display-name>NATIONAL GEOGRAPHIC WILD</display-name>
+    <display-name>NATIONAL GEOGRAPHIC HD</display-name>
   </channel>
-  <programme start="20261218213500 +0000" stop="20261218222500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217000000 +0300" stop="20261217004500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261218222500 +0000" stop="20261218231000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Güneyin Minik Yavruları</title>
-    <desc lang="tr">Avustralya’nın en dikkat çekici yavru hayvanlarıyla tanışmak için unutulmaz bir yolculuğa çıkın. Ormanlardaki koala yavrularından sulardaki timsah yavrularına, taşradaki kanguru yavrularından kıyılardaki kambur balina yavrularına uzanan bu yolculukta her bölüm, vahşi doğada büyümenin zorluklarını, maceralarını ve önemli dönüm noktalarını takip ediyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217004500 +0300" stop="20261217014000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261218231000 +0000" stop="20261218235500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Avrupa’nın Vahşi Harikaları</title>
-    <desc lang="tr">Svalbard’ın buz çölünden Akdeniz’e uzanan bu 6 bölümlük seri, Avrupa’nın en önemli habitatlarını ve balinalardan kartallara, nadir leoparlara kadar eşsiz canlılarını keşfe çıkıyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217014000 +0300" stop="20261217022500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sular Çekilince</title>
   </programme>
-  <programme start="20261218235500 +0000" stop="20261219004000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Güneyin Minik Yavruları</title>
-    <desc lang="tr">Avustralya’nın en dikkat çekici yavru hayvanlarıyla tanışmak için unutulmaz bir yolculuğa çıkın. Ormanlardaki koala yavrularından sulardaki timsah yavrularına, taşradaki kanguru yavrularından kıyılardaki kambur balina yavrularına uzanan bu yolculukta her bölüm, vahşi doğada büyümenin zorluklarını, maceralarını ve önemli dönüm noktalarını takip ediyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217022500 +0300" stop="20261217031000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Mısır Mezarlarının Peşinde</title>
   </programme>
-  <programme start="20261219004000 +0000" stop="20261219013000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Afrika: Vahşi Yuvamız</title>
-    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217031000 +0300" stop="20261217035500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
   </programme>
-  <programme start="20261219013000 +0000" stop="20261219021500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Afrika: Vahşi Yuvamız</title>
-    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217035500 +0300" stop="20261217044000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
   </programme>
-  <programme start="20261219021500 +0000" stop="20261219030000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Afrika: Vahşi Yuvamız</title>
-    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217044000 +0300" stop="20261217052500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
   </programme>
-  <programme start="20261219030000 +0000" stop="20261219034500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Afrika: Vahşi Yuvamız</title>
-    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217052500 +0300" stop="20261217060000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
   </programme>
-  <programme start="20261219034500 +0000" stop="20261219043000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Güneyin Minik Yavruları</title>
-    <desc lang="tr">Avustralya’nın en dikkat çekici yavru hayvanlarıyla tanışmak için unutulmaz bir yolculuğa çıkın. Ormanlardaki koala yavrularından sulardaki timsah yavrularına, taşradaki kanguru yavrularından kıyılardaki kambur balina yavrularına uzanan bu yolculukta her bölüm, vahşi doğada büyümenin zorluklarını, maceralarını ve önemli dönüm noktalarını takip ediyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217060000 +0300" stop="20261217064500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sular Çekilince</title>
   </programme>
-  <programme start="20261219043000 +0000" stop="20261219045500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Çayır Köpekleri Bölgesi</title>
-    <desc lang="tr">Çayır Köpekleri Bölgesi kuzey New Mexico'daki Valles Caldera Ulusal Koruma Alanı'nındaki çayır köpekleri arasındaki benzersiz davranış ve ilişkilere derinlemesine bir bakış sunuyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217064500 +0300" stop="20261217073000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Mısır Mezarlarının Peşinde</title>
   </programme>
-  <programme start="20261219045500 +0000" stop="20261219054500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Alaska'nın Kahramanları</title>
-    <desc lang="tr">Amerika'nın son sınırındaki vahşi hayvanları kurtarmak, rehabilite etmek ve araştırmak için Alaska kahramanlarıyla birlikte bir takım olun. Üç ünlü koruma merkezini temsil eden bu hayvan severler, Alaska'nın vahşi yaşamını korumak için gezegenimizdeki en zorlu yerlerden birinde kara, deniz ve hava yoluyla çalışırlar.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217073000 +0300" stop="20261217081500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
   </programme>
-  <programme start="20261219054500 +0000" stop="20261219063000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Afrika: Vahşi Yuvamız</title>
-    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217081500 +0300" stop="20261217090000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
   </programme>
-  <programme start="20261219063000 +0000" stop="20261219072000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Kutup'ta Hayatta Kalmak</title>
-    <desc lang="tr">Kanada Arktik Bölgesi’nde uzun ve karanlık kış sona erip deniz buzları erimeye başladığında, yaban hayatı yeniden hareketleniyor. Kutup ayıları, kutup tilkileri, kurtlar ve oburlar, buzulları ya da dev karibu sürülerini takip ederek kuzeye doğru yolculuğa hazırlanıyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217090000 +0300" stop="20261217094500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261219072000 +0000" stop="20261219081000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Alaska'nın Kahramanları</title>
-    <desc lang="tr">Amerika'nın son sınırındaki vahşi hayvanları kurtarmak, rehabilite etmek ve araştırmak için Alaska kahramanlarıyla birlikte bir takım olun. Üç ünlü koruma merkezini temsil eden bu hayvan severler, Alaska'nın vahşi yaşamını korumak için gezegenimizdeki en zorlu yerlerden birinde kara, deniz ve hava yoluyla çalışırlar.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217094500 +0300" stop="20261217104000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261219081000 +0000" stop="20261219090000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Afrika: Vahşi Yuvamız</title>
-    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217104000 +0300" stop="20261217113500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Mısır Mezarlarının Peşinde</title>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261219095000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Afrika: Vahşi Yuvamız</title>
-    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217113500 +0300" stop="20261217123000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
   </programme>
-  <programme start="20261219095000 +0000" stop="20261219104000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217123000 +0300" stop="20261217132500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
   </programme>
-  <programme start="20261219104000 +0000" stop="20261219113000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217132500 +0300" stop="20261217142000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sular Çekilince</title>
   </programme>
-  <programme start="20261219113000 +0000" stop="20261219122000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217142000 +0300" stop="20261217151500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Kuzeyin Kahramanları</title>
   </programme>
-  <programme start="20261219122000 +0000" stop="20261219131500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Alaska'nın Kahramanları</title>
-    <desc lang="tr">Amerika'nın son sınırındaki vahşi hayvanları kurtarmak, rehabilite etmek ve araştırmak için Alaska kahramanlarıyla birlikte bir takım olun. Üç ünlü koruma merkezini temsil eden bu hayvan severler, Alaska'nın vahşi yaşamını korumak için gezegenimizdeki en zorlu yerlerden birinde kara, deniz ve hava yoluyla çalışırlar.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217151500 +0300" stop="20261217161000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
   </programme>
-  <programme start="20261219131500 +0000" stop="20261219141000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Alaska'nın Kahramanları</title>
-    <desc lang="tr">Amerika'nın son sınırındaki vahşi hayvanları kurtarmak, rehabilite etmek ve araştırmak için Alaska kahramanlarıyla birlikte bir takım olun. Üç ünlü koruma merkezini temsil eden bu hayvan severler, Alaska'nın vahşi yaşamını korumak için gezegenimizdeki en zorlu yerlerden birinde kara, deniz ve hava yoluyla çalışırlar.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217161000 +0300" stop="20261217170500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
   </programme>
-  <programme start="20261219141000 +0000" stop="20261219150500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Alaska'nın Kahramanları</title>
-    <desc lang="tr">Amerika'nın son sınırındaki vahşi hayvanları kurtarmak, rehabilite etmek ve araştırmak için Alaska kahramanlarıyla birlikte bir takım olun. Üç ünlü koruma merkezini temsil eden bu hayvan severler, Alaska'nın vahşi yaşamını korumak için gezegenimizdeki en zorlu yerlerden birinde kara, deniz ve hava yoluyla çalışırlar.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217170500 +0300" stop="20261217180000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
   </programme>
-  <programme start="20261219150500 +0000" stop="20261219160000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Bertie Gregory ile Kutuplar Özel</title>
-    <desc lang="tr">National Geographic film yapımcısı Bertie Gregory, gezegendeki en zorlu ortamlardan, Antarktika ve Kanada'nın kuzeyine vahşi yaşamı filme almak için seyahat ediyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217180000 +0300" stop="20261217190000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Vahşi Yolculuk: Alaska</title>
-    <desc lang="tr">Nat Geo Wild bugüne kadar televizyonda görülmemiş bir deneyimi Nat Geo Wild ekranlarına getiriyor. Eşsiz sinematografi ve merak uyandıran hikayesiyle gizemlerle dolu olan doğal yaşamı, en iyi şekilde anlatıyor. Nat Geo Wild, Vahşi Yolculuk isimli her Salı 19:00'da gerçekleşen etkinliğiyle sizleri vahşi dünyada unutulmayacak yolculuklara çıkartacak!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217190000 +0300" stop="20261217200000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Misk Öküzü: Kutup'ta Hayatta Kalmak</title>
-    <desc lang="tr">Kuzey Kutbu’nun zorlu tundralarında, Buzul Çağı’ndan günümüze ulaşan misk öküzleri soğuk, açlık ve yırtıcılara karşı birlikte mücadele ediyor. Hayatta kalmak için sürü dayanışmasına ve ortak savunma stratejilerine güvenen bu etkileyici hayvanların yaşamı, yıllar süren çekimlerle gözler önüne seriliyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217200000 +0300" stop="20261217210000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Vahşi̇ Kuzeyde Yaşam</title>
   </programme>
-  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Kış Okulu</title>
-    <desc lang="tr">Yavru bir deniz aygırının yüzme dersi almasını, genç bir geyiğin avlanmayı öğrenmesini ve su samuru yavrularının yırtıcı hayvanlardan kaçmasına yakından bakıyoruz.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217210000 +0300" stop="20261217220000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Kuzeyin Kahramanları</title>
   </programme>
-  <programme start="20261219190000 +0000" stop="20261219195000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Kutup'ta Hayatta Kalmak</title>
-    <desc lang="tr">Kanada Arktik Bölgesi’nde uzun ve karanlık kış sona erip deniz buzları erimeye başladığında, yaban hayatı yeniden hareketleniyor. Kutup ayıları, kutup tilkileri, kurtlar ve oburlar, buzulları ya da dev karibu sürülerini takip ederek kuzeye doğru yolculuğa hazırlanıyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217220000 +0300" stop="20261217230000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Kaçakçıların Peşinde: Büyük Baskın</title>
   </programme>
-  <programme start="20261219195000 +0000" stop="20261219204500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Misk Öküzü: Kutup'ta Hayatta Kalmak</title>
-    <desc lang="tr">Kuzey Kutbu’nun zorlu tundralarında, Buzul Çağı’ndan günümüze ulaşan misk öküzleri soğuk, açlık ve yırtıcılara karşı birlikte mücadele ediyor. Hayatta kalmak için sürü dayanışmasına ve ortak savunma stratejilerine güvenen bu etkileyici hayvanların yaşamı, yıllar süren çekimlerle gözler önüne seriliyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261217230000 +0300" stop="20261218000000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sıfırın Altında Yaşam: İlk Alaskalılar</title>
   </programme>
-  <programme start="20261219204500 +0000" stop="20261219213500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261218000000 +0300" stop="20261218004500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261219213500 +0000" stop="20261219222500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261218004500 +0300" stop="20261218014000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
   </programme>
-  <programme start="20261219213500 +0000" stop="20261219222500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261218014000 +0300" stop="20261218022500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sular Çekilince</title>
   </programme>
-  <programme start="20261219222500 +0000" stop="20261219231000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Yetenekli Dr. Pol</title>
-    <desc lang="tr">Yetenekli Dr. Pol'un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261218022500 +0300" stop="20261218031000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
   </programme>
-  <programme start="20261219231000 +0000" stop="20261219235500 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Misk Öküzü: Kutup'ta Hayatta Kalmak</title>
-    <desc lang="tr">Kuzey Kutbu’nun zorlu tundralarında, Buzul Çağı’ndan günümüze ulaşan misk öküzleri soğuk, açlık ve yırtıcılara karşı birlikte mücadele ediyor. Hayatta kalmak için sürü dayanışmasına ve ortak savunma stratejilerine güvenen bu etkileyici hayvanların yaşamı, yıllar süren çekimlerle gözler önüne seriliyor.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261218031000 +0300" stop="20261218035500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
   </programme>
-  <programme start="20261219235500 +0000" stop="20261220004000 +0000" channel="NationalGeographicWild.tr">
-    <title lang="tr">Alaska'nın Kahramanları</title>
-    <desc lang="tr">Amerika'nın son sınırındaki vahşi hayvanları kurtarmak, rehabilite etmek ve araştırmak için Alaska kahramanlarıyla birlikte bir takım olun. Üç ünlü koruma merkezini temsil eden bu hayvan severler, Alaska'nın vahşi yaşamını korumak için gezegenimizdeki en zorlu yerlerden birinde kara, deniz ve hava yoluyla çalışırlar.</desc>
-    <category lang="tr">Belgesel</category>
+  <programme start="20261218035500 +0300" stop="20261218044000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261218044000 +0300" stop="20261218052500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261218052500 +0300" stop="20261218060000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261218060000 +0300" stop="20261218064500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sular Çekilince</title>
+  </programme>
+  <programme start="20261218064500 +0300" stop="20261218073000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Kuzeyin Kahramanları</title>
+  </programme>
+  <programme start="20261218073000 +0300" stop="20261218081500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261218081500 +0300" stop="20261218090000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261218090000 +0300" stop="20261218094500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
+  </programme>
+  <programme start="20261218094500 +0300" stop="20261218104000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
+  </programme>
+  <programme start="20261218104000 +0300" stop="20261218113500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Saklı Şehirlerin İzinde</title>
+  </programme>
+  <programme start="20261218113500 +0300" stop="20261218123000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261218123000 +0300" stop="20261218132500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261218132500 +0300" stop="20261218142000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sular Çekilince</title>
+  </programme>
+  <programme start="20261218142000 +0300" stop="20261218151500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Saklı Şehirlerin İzinde</title>
+  </programme>
+  <programme start="20261218151500 +0300" stop="20261218161000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261218161000 +0300" stop="20261218170500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261218170500 +0300" stop="20261218180000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazalarının İzinde</title>
+  </programme>
+  <programme start="20261218180000 +0300" stop="20261218190000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
+  </programme>
+  <programme start="20261218190000 +0300" stop="20261218200000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
+  </programme>
+  <programme start="20261218200000 +0300" stop="20261218210000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Antoni Porowski İle Köklerin İzinde</title>
+  </programme>
+  <programme start="20261218210000 +0300" stop="20261218220000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Pozitif Enerji</title>
+  </programme>
+  <programme start="20261218220000 +0300" stop="20261218230000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Oklahoma City Saldırısı: Amerika'da Bir Gün</title>
+  </programme>
+  <programme start="20261218230000 +0300" stop="20261219000000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sıfırın Altında Yaşam: İlk Alaskalılar</title>
+  </programme>
+  <programme start="20261219000000 +0300" stop="20261219004500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
+  </programme>
+  <programme start="20261219004500 +0300" stop="20261219014000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazası Raporu</title>
+  </programme>
+  <programme start="20261219014000 +0300" stop="20261219022500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sular Çekilince</title>
+  </programme>
+  <programme start="20261219022500 +0300" stop="20261219031000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gökyüzünden İkinci Dünya Savaşı</title>
+  </programme>
+  <programme start="20261219031000 +0300" stop="20261219035500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219035500 +0300" stop="20261219044000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219044000 +0300" stop="20261219052500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261219052500 +0300" stop="20261219060000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+  </programme>
+  <programme start="20261219060000 +0300" stop="20261219064500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219064500 +0300" stop="20261219073000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219073000 +0300" stop="20261219081500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219081500 +0300" stop="20261219090000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219090000 +0300" stop="20261219094500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219094500 +0300" stop="20261219104000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Eva Zu Beck İle Süper Yetenekler</title>
+  </programme>
+  <programme start="20261219104000 +0300" stop="20261219113500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+  </programme>
+  <programme start="20261219113500 +0300" stop="20261219123000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Uçak Kazalarının İzinde</title>
+  </programme>
+  <programme start="20261219123000 +0300" stop="20261219132500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Antik Yunan'ın Kayıp Hazineleri</title>
+  </programme>
+  <programme start="20261219132500 +0300" stop="20261219142000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Antik Yunan'ın Kayıp Hazineleri</title>
+  </programme>
+  <programme start="20261219142000 +0300" stop="20261219151500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Antik Yunan'ın Kayıp Hazineleri</title>
+  </programme>
+  <programme start="20261219151500 +0300" stop="20261219161000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Kuzeyin Kahramanları</title>
+  </programme>
+  <programme start="20261219161000 +0300" stop="20261219170500 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">UFO: Bilinmeyene Doğru</title>
+  </programme>
+  <programme start="20261219170500 +0300" stop="20261219180000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Antoni Porowski İle Köklerin İzinde</title>
+  </programme>
+  <programme start="20261219180000 +0300" stop="20261219190000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Pozitif Enerji</title>
+  </programme>
+  <programme start="20261219190000 +0300" stop="20261219200000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Oklahoma City Saldırısı: Amerika'da Bir Gün</title>
+  </programme>
+  <programme start="20261219200000 +0300" stop="20261219210000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Mısır Mezarlarının Peşinde</title>
+  </programme>
+  <programme start="20261219210000 +0300" stop="20261219220000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Saklı Şehirlerin İzinde</title>
+  </programme>
+  <programme start="20261219220000 +0300" stop="20261219230000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Gökyüzünden İkinci Dünya Savaşı</title>
+  </programme>
+  <programme start="20261219230000 +0300" stop="20261220000000 +0300" channel="NationalGeographicWild.tr">
+    <title lang="tr">Sıfırın Altında Yaşam: İlk Alaskalılar</title>
   </programme>
   <channel id="NTV.tr">
     <display-name>NTV HD</display-name>
@@ -11548,76 +11028,9 @@
   <programme start="20261219235500 +0300" stop="20261220000000 +0300" channel="NTV.tr">
     <title lang="tr">Hava Durumu</title>
   </programme>
-  <channel id="PowerTV.tr">
-    <display-name>POWER TV</display-name>
-  </channel>
-  <programme start="20261217205900 +0000" stop="20261218040000 +0000" channel="PowerTV.tr">
-    <title lang="tr">Power Love</title>
-    <desc lang="tr">İki saatinizi romantizme ayırın, gece yarısını takiben slow dans parçaları, gelmiş geçmiş en iyi aşk parçaları ve unutulmaz melodiler bu programda hayat buluyor.</desc>
-    <category lang="tr">Müzik</category>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218070000 +0000" channel="PowerTV.tr">
-    <title lang="tr">Power Morning</title>
-    <desc lang="tr">Her hafta içi sabah hit kliplerin çalındığı programda yol ve trafik durumu, hava durumu, facebook, twitter ve instagram aracılığı ile sosyal medyada olup bitenler ve izleyiciyle anında interaktif iletişim... Türkiye ve dünya çapında müzik dolu haber gündemi ve spor haberlerinden oluşan üç saatlik program, müzik ve eğlence dünyasının nabzını tutuyor.</desc>
-    <category lang="tr">Müzik</category>
-  </programme>
-  <programme start="20261218070000 +0000" stop="20261218120000 +0000" channel="PowerTV.tr">
-    <title lang="tr">Power Hits</title>
-    <desc lang="tr">Son günlerin zirvedeki şarkıları ekrana geliyor...</desc>
-    <category lang="tr">Müzik</category>
-  </programme>
-  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="PowerTV.tr">
-    <title lang="tr">Pop Up</title>
-    <desc lang="tr">Çekim hikayeleri, sanatçı ve şarkıcı ile ilgili bilgiler, mekan ve dekor detayları... Hepsi pop-up'lar halinde sevdiğiniz klibe eşlik ediyor.</desc>
-    <category lang="tr">Müzik</category>
-  </programme>
-  <programme start="20261218130000 +0000" stop="20261218170000 +0000" channel="PowerTV.tr">
-    <title lang="tr">Power Hits</title>
-    <desc lang="tr">Son günlerin zirvedeki şarkıları ekrana geliyor...</desc>
-    <category lang="tr">Müzik</category>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218200000 +0000" channel="PowerTV.tr">
-    <title lang="tr">Power Stage</title>
-    <category lang="tr">Müzik</category>
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261219050000 +0000" channel="PowerTV.tr">
-    <title lang="tr">Dance Trippin</title>
-    <desc lang="tr">Tüm zamanların en hit parçaları...</desc>
-    <category lang="tr">Müzik</category>
-  </programme>
   <channel id="SemerkandTV.tr">
     <display-name>SEMERKAND</display-name>
   </channel>
-  <programme start="20261217213000 +0000" stop="20261217223000 +0000" channel="SemerkandTV.tr">
-    <title lang="tr">Hacegan Sohbetleri</title>
-    <desc lang="tr">Ülkemizin dört bir yanındaki tarihi medreseleri konu alan program, asırlardır süregelen ilim ve irfan geleneğini ekrana taşıyor. Medrese banilerini, şehirlerin manevi mimarlarını ve bıraktıkları mirası hocalardan dinleyerek, izleyiciyi kadim bir ilim yolculuğuna davet ediyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261217223000 +0000" stop="20261217233000 +0000" channel="SemerkandTV.tr">
-    <title lang="tr">Bedesten</title>
-    <desc lang="tr">Bedesten programı, Anadolu'nun farklı köşelerinde gizli kalmış yerleri, geleneksel meslekleri ve el emeğiyle sürdürülen hünerleri ekranlara taşır. Usta-çırak ilişkileri, kültürel miras ve yerel yaşam, samimi bir anlatımla izleyiciye sunulur.</desc>
-    <category lang="tr">Belgesel</category>
-  </programme>
-  <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="SemerkandTV.tr">
-    <title lang="tr">Safvetü't-Tefasir Dersleri</title>
-    <desc lang="tr">Abdülaziz Umay hocamızın Safvetü't-Tefasir Dersleri, Yüce Kitabımız Kur'an-ı Kerim'in tefsirini detaylı ve anlaşılır bir şekilde izleyiciye sunuyor. Derslerde ayetlerin anlamı, bağlamı, hikmetleri ve uygulama yönleri ele alınıyor.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="SemerkandTV.tr">
-    <title lang="tr">Hasbihal</title>
-    <desc lang="tr">Fatih Yasin Demiral programı, her hafta farklı konuk ve konularla izleyiciyle buluşuyor. Güncel meseleler, kültür, eğitim ve toplum konuları, samimi ve bilgilendirici sohbetlerle ele alınıyor. İzleyiciler, farklı bakış açılarıyla zengin bir içerik deneyimi yaşıyor.</desc>
-    <category lang="tr">Tartışma</category>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="SemerkandTV.tr">
-    <title lang="tr">Delail-ül Hayrat</title>
-    <desc lang="tr">Delâilü'l-Hayrât, 15. yüzyılda İmam Cezûlî tarafından kaleme alınmış ve Peygamber Efendimiz'e (s.a.v.) salât ve selâmlar içeren meşhur bir dua ve zikir kitabıdır. Müslüman coğrafyada yüzyıllardır okunmaya devam eden eser, manevi huzur veren salavî metinleri, duaları ve tertip edilmiş zikir düzeniyle tanınır.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="SemerkandTV.tr">
-    <title lang="tr">Hatm-i Şerif</title>
-    <desc lang="tr">Hatm-i Şerif, dini ve kültürel içeriklere odaklanan izleyiciye kutsal metinlerin anlamını, önemini ve ibadet pratiklerini detaylı ve anlaşılır bir şekilde sunan bir programdır. Programda dini ritüeller ve toplumsal değerler ele alınır izleyicilerin hem bilgi edinmesi hem de manevi olarak beslenmesi amaçlanır.</desc>
-    <category lang="tr">Magazin</category>
-  </programme>
   <programme start="20261218040000 +0000" stop="20261218053000 +0000" channel="SemerkandTV.tr">
     <title lang="tr">Tefsir-i Mevakib</title>
     <desc lang="tr">Tefsir-i Mevâkıb, Osmanlı döneminde hazırlanmış, Kur'ân-ı Kerîm ayetlerini halkın anlayacağı sade ve akıcı bir dille açıklayan önemli bir eserdir. Âyetlerin nüzul sebepleri, kelime anlamları, tarihî bağlamları ve ahlaki mesajları detaylandırılarak derin bir kavrayış sunar.</desc>
@@ -11702,6 +11115,36 @@
     <title lang="tr">Bedesten</title>
     <desc lang="tr">Bedesten programı, Anadolu'nun farklı köşelerinde gizli kalmış yerleri, geleneksel meslekleri ve el emeğiyle sürdürülen hünerleri ekranlara taşır. Usta-çırak ilişkileri, kültürel miras ve yerel yaşam, samimi bir anlatımla izleyiciye sunulur.</desc>
     <category lang="tr">Belgesel</category>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261218233000 +0000" channel="SemerkandTV.tr">
+    <title lang="tr">Yüzyılın Âlimleri</title>
+    <desc lang="tr">Yüzyılın Âlimleri, İslâm dünyasının son yüzyılda yetiştirdiği önemli âlimleri ekranlara taşıyor. Hayatları, eserleri ve topluma katkılarıyla hem akademik hem de genel izleyiciye ilham veren program, âlimlerin düşünce sistemlerini ve dini-hukuki yaklaşımlarını detaylı şekilde aktarıyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="SemerkandTV.tr">
+    <title lang="tr">Riyazü's-Sâlihîn Dersleri</title>
+    <desc lang="tr">Riyazü's-Sâlihîn Dersleri, İmam Nevevî'nin meşhur eserinden hareketle ahlak, ibadet, güzel davranışlar ve toplumsal erdemleri ele alıyor. Dersler, günlük hayata uygulanabilir örneklerle izleyiciye aktarılıyor ve manevi bir rehber sunuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="SemerkandTV.tr">
+    <title lang="tr">Kısas-ı Enbiya</title>
+    <desc lang="tr">Hakan Öner, Peygamber kıssalarını izleyiciye anlaşılır ve etkileyici bir şekilde aktarıyor. Her kıssa, hem tarihi ve kültürel bağlamıyla hem de günümüz için taşıdığı derslerle sunularak izleyicilere hem bilgi hem de ibret kazandırıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="SemerkandTV.tr">
+    <title lang="tr">Delail-ül Hayrat</title>
+    <desc lang="tr">Delâilü'l-Hayrât, 15. yüzyılda İmam Cezûlî tarafından kaleme alınmış ve Peygamber Efendimiz'e (s.a.v.) salât ve selâmlar içeren meşhur bir dua ve zikir kitabıdır. Müslüman coğrafyada yüzyıllardır okunmaya devam eden eser, manevi huzur veren salavî metinleri, duaları ve tertip edilmiş zikir düzeniyle tanınır.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="SemerkandTV.tr">
+    <title lang="tr">Hatm-i Şerif</title>
+    <desc lang="tr">Hatm-i Şerif, dini ve kültürel içeriklere odaklanan izleyiciye kutsal metinlerin anlamını, önemini ve ibadet pratiklerini detaylı ve anlaşılır bir şekilde sunan bir programdır. Programda dini ritüeller ve toplumsal değerler ele alınır izleyicilerin hem bilgi edinmesi hem de manevi olarak beslenmesi amaçlanır.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219053000 +0000" channel="SemerkandTV.tr">
+    <title lang="tr">Tefsir-i Mevakib</title>
+    <desc lang="tr">Tefsir-i Mevâkıb, Osmanlı döneminde hazırlanmış, Kur'ân-ı Kerîm ayetlerini halkın anlayacağı sade ve akıcı bir dille açıklayan önemli bir eserdir. Âyetlerin nüzul sebepleri, kelime anlamları, tarihî bağlamları ve ahlaki mesajları detaylandırılarak derin bir kavrayış sunar.</desc>
+    <category lang="tr">Magazin</category>
   </programme>
   <channel id="ShowTV.tr">
     <display-name>SHOW TV HD</display-name>
@@ -11798,29 +11241,6 @@
   </programme>
   <programme start="20261219234500 +0300" stop="20261220013000 +0300" channel="ShowTV.tr">
     <title lang="tr">Aldanış</title>
-  </programme>
-  <channel id="SpacetoonTurkey.tr">
-    <display-name>SPACETOON</display-name>
-  </channel>
-  <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="SpacetoonTurkey.tr">
-    <title lang="tr">Kuroko'nun Basketbolu</title>
-    <desc lang="tr">Mucize Nesil takımının gölgede kalan gizemli oyuncusu Kuroko Tetsuya, Seirin Lisesi'nin basketbol takımına katılıyor! Hırslı Taiga Kagami ile güçlerini birleştiren Kuroko, eski takım arkadaşlarına meydan okuyor. Takım ruhunu anlatan soluksuz bir spor animesi.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="SpacetoonTurkey.tr">
-    <title lang="tr">Kuroko'nun Basketbolu</title>
-    <desc lang="tr">Mucize Nesil takımının gölgede kalan gizemli oyuncusu Kuroko Tetsuya, Seirin Lisesi'nin basketbol takımına katılıyor! Hırslı Taiga Kagami ile güçlerini birleştiren Kuroko, eski takım arkadaşlarına meydan okuyor. Takım ruhunu anlatan soluksuz bir spor animesi.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="SpacetoonTurkey.tr">
-    <title lang="tr">Zatonya</title>
-    <desc lang="tr">Sırrı, hayal gücü geniş, biraz da çılgın bir mucittir. Taş devrinde yaşamasına rağmen sıra dışı icatlarıyla Zatonyayı herkes için daha iyi bir yer hâline getirmeyi hayal eder. SSırrı ve mahalle sakinleri, kasabanın iyiliği için birbirinden heyecanlı icatlar ve keşiflerle dolu maceralara atılır.</desc>
-    <category lang="tr">Çocuk</category>
-  </programme>
-  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="SpacetoonTurkey.tr">
-    <title lang="tr">Zatonya</title>
-    <desc lang="tr">Sırrı, hayal gücü geniş, biraz da çılgın bir mucittir. Taş devrinde yaşamasına rağmen sıra dışı icatlarıyla Zatonyayı herkes için daha iyi bir yer hâline getirmeyi hayal eder. SSırrı ve mahalle sakinleri, kasabanın iyiliği için birbirinden heyecanlı icatlar ve keşiflerle dolu maceralara atılır.</desc>
-    <category lang="tr">Çocuk</category>
   </programme>
   <channel id="StarTV.tr">
     <display-name>STAR TV HD</display-name>
@@ -12515,14 +11935,6 @@
   <programme start="20261219220000 +0300" stop="20261220000000 +0300" channel="TGRTHaber.tr">
     <title lang="tr">Yakup Sağlam ile Bugünden Yarına</title>
   </programme>
-  <channel id="Tivi6.tr">
-    <display-name>TİVİ6</display-name>
-  </channel>
-  <programme start="20261219200000 +0000" stop="20261220205900 +0000" channel="Tivi6.tr">
-    <title lang="tr">Joe Kidd</title>
-    <desc lang="tr">Eski bir ödül avcısı zengin bir arsa sahibine isteksizce yardımcı olur ve onun yardımcıları da Meksikalı devrim liderini takip eder.</desc>
-    <category lang="tr">Film</category>
-  </programme>
   <channel id="TRT1.tr">
     <display-name>TRT 1 HD</display-name>
   </channel>
@@ -12642,6 +12054,79 @@
   </programme>
   <programme start="20261219200000 +0300" stop="20261220001500 +0300" channel="TRT1.tr">
     <title lang="tr">Gönül Dağı</title>
+  </programme>
+  <channel id="TRT3.tr">
+    <display-name>TRT 3</display-name>
+  </channel>
+  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="TRT3.tr">
+    <title lang="tr">UEFA Şampiyonlar Ligi Özetler</title>
+    <desc lang="tr">UEFA Şampiyonlar Liginde haftanın karşılaşmalarının özet görüntüleri ekranlarınıza geliyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="TRT3.tr">
+    <title lang="tr">Orhan Ayhan'la</title>
+    <desc lang="tr">Goller, nakavtlar, portreler ve anılar...Spor basınının duayen ismi Orhan Ayhan, spor tarihine ışık tutuyor.Tarihin unutulmaz isimleri ve onların hikayeleri bu programda izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219080000 +0000" channel="TRT3.tr">
+    <title lang="tr">Hafta Sonu Manşet</title>
+    <desc lang="tr">Hafta Sonu Manşet</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="TRT3.tr">
+    <title lang="tr">41. Dakika</title>
+    <desc lang="tr">Basketbol dünyasının önemli gelişmeleri, liglerdeki son durum, şampiyonalar, öne çıkan takımlar ve basketbolcular... Hepsi ve daha fazlası 41. Dakika'da...</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219103000 +0000" channel="TRT3.tr">
+    <title lang="tr">Avrupa Sahnesi</title>
+    <desc lang="tr">Şampiyonlar Ligi, Avrupa Ligi ve Konferans Ligi'nde gerçekleştirilen maçlar, konukların katılımıyla ele alınıyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219123000 +0000" channel="TRT3.tr">
+    <title lang="tr">Batman P. - Antalyaspor</title>
+    <desc lang="tr">Trendyol 1. Lig 19. hafta maçında Batman Petrol Spor A.Ş. ve Antalyaspor takımları karşılaşıyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="TRT3.tr">
+    <title lang="tr">Spor Bülteni</title>
+    <desc lang="tr">Spora dair flaş gelişmeler, son dakika haberleri ve canlı bağlantılar Spor Bülteni'nde.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="TRT3.tr">
+    <title lang="tr">Kayserispor - Boluspor</title>
+    <desc lang="tr">Trendyol 1. Lig 19. hafta maçında Metro Holding Kayserispor ve Boluspor takımları karşılaşıyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="TRT3.tr">
+    <title lang="tr">Spor Haftasonu</title>
+    <desc lang="tr">Spor dünyasında yaşanan tüm gelişmeler bu programda izleyici ile buluşuyor. Maç özetleri, gündemden haberler, diğer branşlardan öne çıkanlar, maç önü ve maç sonu canlı bağlantılar ve yorumlar Spor Hafta Sonu'nda.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="TRT3.tr">
+    <title lang="tr">Fatih Karagümrük - Bodrum</title>
+    <desc lang="tr">Trendyol 1. Lig 19. hafta maçında Mısırlıcomtr Fatih Karagümrük A.Ş. ve Bodrum FK takımları karşılaşıyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="TRT3.tr">
+    <title lang="tr">Stadyum</title>
+    <desc lang="tr">Süper Lig heyecanı, Türkiye'nin ekran klasiği Stadyum'da yaşanıyor. Maçların özet görüntüleri, değerlendirmeleri ve canlı bağlantıları Stadyum'da.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="TRT3.tr">
+    <title lang="tr">Teknik Analiz</title>
+    <desc lang="tr">Süper Lig maçlarının heyecanı Teknik Analiz'de yaşanıyor. Maç özetleri, hakem kararlarının değerlendirilmesi, maç sonu yorumları ve istatistikler hepsi Teknik Analiz'de sizleri bekliyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="TRT3.tr">
+    <title lang="tr">Futbol Gecesi</title>
+    <desc lang="tr">Süper Lig heyecanı TRT Spor'da yaşanıyor. Maçların özet görüntüleri, değerlendirmeler ve canlı bağlantılar Futbol Gecesi'nde ekranlarınıza geliyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220004500 +0000" channel="TRT3.tr">
+    <title lang="tr">Kayserispor - Boluspor</title>
+    <desc lang="tr">Trendyol 1. Lig 19. hafta maçında Metro Holding Kayserispor ve Boluspor takımları karşılaşıyor.</desc>
+    <category lang="tr">Spor</category>
   </programme>
   <channel id="TRTAvaz.tr">
     <display-name>TRT AVAZ HD</display-name>
